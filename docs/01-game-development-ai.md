@@ -1,0 +1,65 @@
+# 게임 개발과 AI
+
+## 1. 개발자들은 실제로 얼마나 쓰나 (GDC 조사)
+
+| 조사 | 응답자 | AI 사용률 | 업계에 해롭다는 응답 |
+|---|---|---|---|
+| GDC 2026 게임 산업 현황 보고서 (2026.1) | 2,300여 명 | 36% (스튜디오 근무자는 30%) | 50% 이상 (2년 전 18%) |
+| GDC 후속 조사 (2026.11) | 2,600여 명 (63% 미국 거주) | **40%** | **55%** |
+
+- 쓰는 용도: 자료 조사·아이디어 구상이 가장 많고, 코드 생성은 AI 사용자의 절반 정도, 게임 시제품 제작 37%
+- 게임 속 그림·소리 같은 **최종 결과물**에 AI를 쓴 스튜디오는 이용자 반발로 계획을 바꾸는 경우가 많았습니다.
+- 엔진 점유: 언리얼 42%, 유니티 30%
+- 개발자 83%가 3년 안에 AI가 팀 규모와 역할을 바꿀 것으로 예상했습니다.
+
+## 2. 국내 사례: 게임 그림 규격 벤치마크 (앵커노드 × 업스테이지)
+
+| 항목 | 내용 |
+|---|---|
+| 목적 | AI가 그림을 '예쁘게' 그리는지가 아니라, **게임에 바로 쓸 수 있는 규격**(크기, 기준점, 투명 처리, 엔진 설정값)을 이해하고 검수하는지 측정 |
+| 역할 분담 | 앵커노드: 규격 정의·문제·정답 설계 / 업스테이지: 솔라 모델·API·벤치마크 설계 지원 |
+| 사전 검증 | '솔라 프로 4'가 유니티 에셋 설정 파일을 분석해 규격 규칙 목록 작성 |
+| 배경 사업 | 서울경제진흥원(SBA) 'DIP-Spot 오픈이노베이션 in 동작' 협업과제 |
+| 공개 결과물 (2026.12) | 새로 그린 게임 그림 254장, 문제 92개(+예시 6개), 자동 채점기. 코드 Apache-2.0, 데이터 CC BY 4.0. 오노마AI가 결과 재현 |
+
+**시사점**: "AI가 현장 규칙을 지키는가"를 재는 문제집은 다른 분야(도서관 목록 규칙, 공문서 규정)에도 그대로 응용할 수 있습니다.
+
+### 앵커노드의 게임 AI 도구 'GameAIfy(게미파이)'
+
+- 넥슨·네오위즈·엔씨소프트 출신 경력자들이 세운 회사
+- 캐릭터의 복식·화풍을 유지하면서 게임 엔진에 바로 넣을 수 있는 에셋 생성
+- 캐릭터 한 장으로 표정 변화, 걷기 동작 등 애니메이션 생성
+
+## 3. AI가 직접 게임을 만드는 흐름
+
+- Claude Fable 5 출시 때 연구자들이 프롬프트 하나로 플레이 가능한 게임을 만드는 시연이 소개됐습니다.
+- GDC 2026 Google 부스에서는 Gemini로 만든 게임을 체험할 수 있었습니다.
+- 월드 모델(Genie 4)은 게임 엔진 없이 실시간으로 게임 같은 세계를 그립니다. → [02-world-models.md](02-world-models.md)
+
+## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
+
+| 용도 | 도구 |
+|---|---|
+| 게임 엔진 | Godot(완전 무료 오픈소스), Phaser(웹브라우저용) |
+| 도트 그림 | Piskel, LibreSprite |
+| 캐릭터 이미지 생성 | ComfyUI + 공개 이미지 모델 (같은 캐릭터 유지에는 LoRA 학습) |
+| 가장 쉬운 길 | AI 코딩 도구에 캐릭터 그림을 주고 간단한 웹게임 제작 요청 |
+
+주의: 캐릭터 저작권 소재, 이미지 모델의 상업 이용 조건을 먼저 확인하세요.
+
+## 출처
+
+- GDC, 2026 State of the Game Industry: https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/
+- GamesRadar, GDC 2026.11 조사: https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/
+- TweakTown, GDC 조사: https://www.tweaktown.com/news/114686/nearly-half-of-game-developers-now-use-generative-ai-even-though-most-arent-happy-about-it/index.html
+- Game Developer, 용도 분석: https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-
+- 지디넷코리아, 앵커노드·업스테이지 벤치마크 (2026.10.20): https://zdnet.co.kr/view?no=20261020110837
+- 지디넷코리아/다음, 앵커노드 GameAIfy: https://v.daum.net/v/20260506173015935
+- 게임동아/다음, 게미파이 체험기: https://v.daum.net/v/y1BpxjJ6v3?f=p
+- CNET/AOL, GDC 2026 현장: https://www.aol.com/articles/generative-ai-gaming-facing-pushback-120100355.html
+- Outlook Respawn, Fable 5 게임 생성: https://respawn.outlookindia.com/pop-culture/pop-culture-news/claude-fable-5-brings-mythos-ai-to-public-users
+- 벤치마크 공개 소식: 유튜브 쇼츠 @hunkims (2026.12.17 화면 기준)
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성

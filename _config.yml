@@ -1,0 +1,7 @@
+title: "게임·문화콘텐츠 AI 아카이브"
+description: "게임 개발, 월드 모델, 문화유산 복원, 창작 도구, 저작권 정책 소식을 매일 모아 정리합니다."
+theme: jekyll-theme-cayman
+lang: ko
+markdown: kramdown
+exclude:
+  - "*/TEMPLATE.md"
