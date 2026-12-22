@@ -10,6 +10,7 @@
 | 2026.5.18 | 공정이용 안내서 영문본 발간 | |
 | 2026.9.11 | 한일 저작권 정부 간 회의 | AI 시대 저작권 제도 논의 |
 | 2026.11.12 | **2026 서울 저작권 포럼** | 저작권 등록 때 **AI 사용 여부와 활용 범위를 밝히도록** 시행령·시행규칙 개정 추진 발표 |
+| 2026.12.22 | 한국음악저작권협회(민간 단체) AI 활용 음악 등록 규정 | 영역별로 사람의 주도적 창작 필요, AI 사용 내용 신고. 2027.1.4 시행 |
 
 - 안내서는 저작권위원회 누리집에서 볼 수 있습니다.
 - 서울 저작권 포럼에서는 미국 판결도 소개됐습니다: 합법적으로 얻은 저작물의 학습은 공정이용이 될 수 있지만, 불법 복제물 이용은 침해로 본 판단(Anthropic 사건).
@@ -45,8 +46,10 @@
 - PPC Land, 와이즈뮤직 소송 (2026.12.22): https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/
 - Music Business Worldwide, 인도 항소심 (2026.12.17): https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/
 - WinBuzzer, 에픽 약관 (2026.12.21): https://winbuzzer.com/2026/12/21/epic-keeps-ban-on-training-generative-ai-with-fortnite-gameplay-content-xcxwbn
+- 헤럴드경제, 음저협, AI 활용 음악 등록 기준 통과 — 2027년 1월 4일부터 저작권료 길 열려 (2026.12.22): https://biz.heraldcorp.com/article/10977714
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: 와이즈뮤직 소송, 인도 항소심, 에픽 약관 추가
+- 2026-12-23: 음저협 AI 활용 음악 등록 규정 추가

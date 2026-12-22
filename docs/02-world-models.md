@@ -34,6 +34,10 @@
 - 발표 직후 게임 회사 주가가 흔들렸습니다(Bloomberg).
 - 다만 Google은 게임 엔진을 대체한다고 말하지 않았고, 가격·성능 지표도 공개하지 않았습니다.
 
+### 다른 갈래: 3D 파일을 남기는 모델
+
+- World Labs **Martel** (2026.12.21, 연구 공개): 이미지 한 장으로 유지되는 3D 세계를 만들어 가우시안 스플랫·메시로 출력합니다. 10미터 구역 하나에 약 1분(회사 발표).
+
 ## 3. 영상 생성과의 관계
 
 → [01-core-tech/04-multimodal-video.md](https://github.com/altarry-prog/ai-core-tech/blob/main/docs/04-multimodal-video.md)
@@ -54,7 +58,9 @@
 - Emergent Mind, Genie 4 해설: https://www.emergentmind.com/genie-4
 - Winzheng, 연속성·로봇 시연: https://www.winzheng.com/en/article/google-deepmind-genie-4-world-model-native-audio-realtime
 - Let's Data Science (The Verge 인용): https://letsdatascience.com/news/google-announces-genie-4-world-model-with-audio-and-real-tim-63c42848
+- World Labs, World Labs, 사진 한 장으로 3D 세계를 만드는 'Martel' 연구 공개 (2026.12.21): https://worldlabs.ai/blog/martel
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-23: World Labs Martel 추가

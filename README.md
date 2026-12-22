@@ -3,7 +3,7 @@
 게임 개발, 월드 모델, 문화유산 복원, 창작 도구, 저작권 정책 소식을 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-game-culture/
-- **마지막 갱신**: 2026-12-22
+- **마지막 갱신**: 2026-12-23
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
@@ -11,8 +11,10 @@
 
 <!-- LATEST:START -->
 - **2026-12-22** [게임개발] [국내 게임업계 종사자 88.2%가 업무에 AI 사용 — 콘진원 조사](https://www.sisajournal-e.com/news/articleView.html?idxno=425933)
+- **2026-12-22** [저작권·정책] [음저협, AI 활용 음악 등록 기준 통과 — 2027년 1월 4일부터 저작권료 길 열려](https://biz.heraldcorp.com/article/10977714)
 - **2026-12-21** [게임개발] [OpenAI, GPT-Ada로 2주 만에 만든 게임 2종 공개](https://openai.com/index/next-generation-game-development/)
 - **2026-12-21** [저작권·정책] [에픽게임즈, 포트나이트 플레이 자료로 생성형 AI 학습 금지 조항 유지](https://winbuzzer.com/2026/12/21/epic-keeps-ban-on-training-generative-ai-with-fortnite-gameplay-content-xcxwbn)
+- **2026-12-21** [월드모델] [World Labs, 사진 한 장으로 3D 세계를 만드는 'Martel' 연구 공개](https://worldlabs.ai/blog/martel)
 - **2026-12-18** [저작권·정책] [와이즈뮤직, Anthropic과 Suno 상대로 저작권 소송 제기](https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/)
 - **2026-12-17** [게임개발] [앵커노드×업스테이지, 게임 그림 규격 벤치마크 공개 (그림 254장, 문제 92개)](https://zdnet.co.kr/view?no=20261020110837)
 - **2026-12-17** [저작권·정책] [소니·유니버설·워너·T시리즈, 인도 법원의 OpenAI 학습 허용 판단에 이의](https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/)
