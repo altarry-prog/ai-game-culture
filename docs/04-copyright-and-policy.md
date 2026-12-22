@@ -22,6 +22,9 @@
 
 - EU AI법: AI 생성 콘텐츠 표시(투명성) 의무는 일정대로 2026.8.2부터 적용. 사람의 모습을 무단으로 쓴 AI 이미지 금지 조항 추가 → [04-future/02-regulation-timeline.md](https://github.com/altarry-prog/ai-future/blob/main/docs/02-regulation-timeline.md)
 - Anthropic은 2026.8.2 이후 출시 모델에 보이지 않는 워터마크를 넣겠다고 했고, Fable 5.1부터 적용했습니다.
+- 미국: 와이즈뮤직이 Anthropic과 Suno에 저작권 소송 제기(2026.12.18). 원고 주장 단계입니다.
+- 인도: 델리 고등법원이 7월 가처분 단계에서 ChatGPT의 기사 학습을 사적 이용 예외로 봤고, 음반사들이 항소심 참여를 신청했습니다. 다음 심리는 2027.3.15입니다.
+- 게임 약관: 에픽게임즈는 포트나이트 등에서 뽑아낸 콘텐츠로 생성형 AI를 학습시키는 것을 계속 금지합니다.
 
 ## 4. 도서관이 챙길 점
 
@@ -39,7 +42,11 @@
 - 지디넷코리아, 문체부 AI 정책 흐름: https://zdnet.co.kr/view?no=20260326114145
 - 문체부, K-콘텐츠 인재양성 (2026.1.12): https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22187
 - 인사이트, 16개 단체 반발: https://www.insight.co.kr/news/537795
+- PPC Land, 와이즈뮤직 소송 (2026.12.22): https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/
+- Music Business Worldwide, 인도 항소심 (2026.12.17): https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/
+- WinBuzzer, 에픽 약관 (2026.12.21): https://winbuzzer.com/2026/12/21/epic-keeps-ban-on-training-generative-ai-with-fortnite-gameplay-content-xcxwbn
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-22: 와이즈뮤직 소송, 인도 항소심, 에픽 약관 추가

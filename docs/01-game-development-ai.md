@@ -11,6 +11,8 @@
 - 게임 속 그림·소리 같은 **최종 결과물**에 AI를 쓴 스튜디오는 이용자 반발로 계획을 바꾸는 경우가 많았습니다.
 - 엔진 점유: 언리얼 42%, 유니티 30%
 - 개발자 83%가 3년 안에 AI가 팀 규모와 역할을 바꿀 것으로 예상했습니다.
+- 국내: 한국콘텐츠진흥원 종사자 조사(3,000명)에서 **88.2%**가 업무에 AI 사용(지난해 72%), 73.1%가 생산성 향상 응답 (시사저널e, 2026.12.22)
+- 2026년 스팀 출시작 34,823개 중 43.7%가 생성형 AI 사용을 표시 (같은 기사)
 
 ## 2. 국내 사례: 게임 그림 규격 벤치마크 (앵커노드 × 업스테이지)
 
@@ -34,6 +36,8 @@
 
 - Claude Fable 5 출시 때 연구자들이 프롬프트 하나로 플레이 가능한 게임을 만드는 시연이 소개됐습니다.
 - GDC 2026 Google 부스에서는 Gemini로 만든 게임을 체험할 수 있었습니다.
+- OpenAI는 GPT-Ada로 2주 만에 만든 게임 'CRITTERZ'와 'Bite Size Town'을 연구 미리보기로 소개했습니다(2026.12.21, 자체 발표).
+- AI 사용 범위를 밝힌 1인 개발 게임 '디필레이드'가 스팀 매출 1위에 올랐습니다(2026.12).
 - 월드 모델(Genie 4)은 게임 엔진 없이 실시간으로 게임 같은 세계를 그립니다. → [02-world-models.md](02-world-models.md)
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
@@ -59,7 +63,11 @@
 - CNET/AOL, GDC 2026 현장: https://www.aol.com/articles/generative-ai-gaming-facing-pushback-120100355.html
 - Outlook Respawn, Fable 5 게임 생성: https://respawn.outlookindia.com/pop-culture/pop-culture-news/claude-fable-5-brings-mythos-ai-to-public-users
 - 벤치마크 공개 소식: 유튜브 쇼츠 @hunkims (2026.12.17 화면 기준)
+- 시사저널e, 2026 게임산업 결산 (2026.12.22): https://www.sisajournal-e.com/news/articleView.html?idxno=425933
+- OpenAI, GPT-Ada 게임 제작 (2026.12.21): https://openai.com/index/next-generation-game-development/
+- 인벤, 디필레이드 (2026.12.16): https://www.inven.co.kr/webzine/news/?news=324628
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-22: 국내 종사자 AI 사용률, GPT-Ada 제작 게임, 디필레이드 추가

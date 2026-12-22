@@ -3,20 +3,20 @@
 게임 개발, 월드 모델, 문화유산 복원, 창작 도구, 저작권 정책 소식을 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-game-culture/
-- **마지막 갱신**: 2026-12-18
+- **마지막 갱신**: 2026-12-22
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-22** [게임개발] [국내 게임업계 종사자 88.2%가 업무에 AI 사용 — 콘진원 조사](https://www.sisajournal-e.com/news/articleView.html?idxno=425933)
+- **2026-12-21** [게임개발] [OpenAI, GPT-Ada로 2주 만에 만든 게임 2종 공개](https://openai.com/index/next-generation-game-development/)
+- **2026-12-21** [저작권·정책] [에픽게임즈, 포트나이트 플레이 자료로 생성형 AI 학습 금지 조항 유지](https://winbuzzer.com/2026/12/21/epic-keeps-ban-on-training-generative-ai-with-fortnite-gameplay-content-xcxwbn)
+- **2026-12-18** [저작권·정책] [와이즈뮤직, Anthropic과 Suno 상대로 저작권 소송 제기](https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/)
 - **2026-12-17** [게임개발] [앵커노드×업스테이지, 게임 그림 규격 벤치마크 공개 (그림 254장, 문제 92개)](https://zdnet.co.kr/view?no=20261020110837)
-- **2026-11-12** [게임개발] [GDC 조사 — 게임 개발자 40% 생성형 AI 사용, 55%는 업계에 해롭다고 응답](https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/)
-- **2026-11-12** [저작권·정책] [문체부, 저작권 등록 시 AI 사용 여부 명시 추진 (2026 서울 저작권 포럼)](https://zdnet.co.kr/view/?no=20261112160345)
-- **2026-10-27** [월드모델] [Google DeepMind, Genie 4 월드 모델 발표 — 소리·대화·실시간 장면 변경](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/)
-- **2026-09-24** [영상·이미지] [OpenAI Sora 2 API 종료](https://pinggy.io/blog/best_video_generation_ai_models/)
-- **2026-09-23** [문화유산] [고대 그리스어 AI 'Apollo' 공개 — 사라진 구절 복원](https://www.heritagedaily.com/2026/09/ai-reconstructs-missing-passages-in-2000-year-old-texts/159388)
-- **2026-02-26** [저작권·정책] [문체부, 생성형 AI 저작물 학습 '공정이용' 안내서 발간](https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22261)
+- **2026-12-17** [저작권·정책] [소니·유니버설·워너·T시리즈, 인도 법원의 OpenAI 학습 허용 판단에 이의](https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/)
+- **2026-12-16** [게임개발] [생성형 AI 사용 밝힌 1인 개발 게임 '디필레이드', 스팀 매출 1위](https://www.inven.co.kr/webzine/news/?news=324628)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
