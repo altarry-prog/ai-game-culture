@@ -12,13 +12,14 @@
 <!-- LATEST:START -->
 - **2026-12-22** [게임개발] [국내 게임업계 종사자 88.2%가 업무에 AI 사용 — 콘진원 조사](https://www.sisajournal-e.com/news/articleView.html?idxno=425933)
 - **2026-12-22** [저작권·정책] [음저협, AI 활용 음악 등록 기준 통과 — 2027년 1월 4일부터 저작권료 길 열려](https://biz.heraldcorp.com/article/10977714)
+- **2026-12-22** [게임개발] [(전망) 팀 스위니 에픽게임즈 대표, 2027년 게임업계 감원은 AI 전환에 실패한 회사에 몰릴 것](https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383)
 - **2026-12-21** [게임개발] [OpenAI, GPT-Ada로 2주 만에 만든 게임 2종 공개](https://openai.com/index/next-generation-game-development/)
 - **2026-12-21** [저작권·정책] [에픽게임즈, 포트나이트 플레이 자료로 생성형 AI 학습 금지 조항 유지](https://winbuzzer.com/2026/12/21/epic-keeps-ban-on-training-generative-ai-with-fortnite-gameplay-content-xcxwbn)
 - **2026-12-21** [월드모델] [World Labs, 사진 한 장으로 3D 세계를 만드는 'Martel' 연구 공개](https://worldlabs.ai/blog/martel)
+- **2026-12-21** [게임개발] [5년 만든 인디 레이싱 게임, 생성형 AI로 20분 만에 복제돼 — 개발자 개발 중단 선언](https://www.gamemeca.com/en/view.php?gid=1786046)
 - **2026-12-18** [저작권·정책] [와이즈뮤직, Anthropic과 Suno 상대로 저작권 소송 제기](https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/)
+- **2026-12-18** [영상·이미지] [애니플러스, 웹툰·제작사 15곳과 AI 애니메이션 공동 제작 협약](https://www.viva100.com/article/20261218500590)
 - **2026-12-17** [게임개발] [앵커노드×업스테이지, 게임 그림 규격 벤치마크 공개 (그림 254장, 문제 92개)](https://zdnet.co.kr/view?no=20261020110837)
-- **2026-12-17** [저작권·정책] [소니·유니버설·워너·T시리즈, 인도 법원의 OpenAI 학습 허용 판단에 이의](https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/)
-- **2026-12-16** [게임개발] [생성형 AI 사용 밝힌 1인 개발 게임 '디필레이드', 스팀 매출 1위](https://www.inven.co.kr/webzine/news/?news=324628)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

@@ -38,6 +38,8 @@
 - GDC 2026 Google 부스에서는 Gemini로 만든 게임을 체험할 수 있었습니다.
 - OpenAI는 GPT-Ada로 2주 만에 만든 게임 'CRITTERZ'와 'Bite Size Town'을 연구 미리보기로 소개했습니다(2026.12.21, 자체 발표).
 - AI 사용 범위를 밝힌 1인 개발 게임 '디필레이드'가 스팀 매출 1위에 올랐습니다(2026.12).
+- 반대로 생성형 AI로 인디 게임을 짧은 시간에 베끼는 일도 논란입니다. 'SPGP 슈퍼 폴리곤 그랑프리' 개발자는 약 20분 만에 만든 복제 게임이 공개되자 정식판 출시 뒤 개발을 그만두겠다고 밝혔습니다(2026.12.21, 개발자 설명 기준).
+- [전망] 에픽게임즈 팀 스위니 대표는 2027년 감원이 AI 전환에 실패한 회사에 몰릴 것이라고 주장했습니다(2026.12.22 보도).
 - 월드 모델(Genie 4)은 게임 엔진 없이 실시간으로 게임 같은 세계를 그립니다. → [02-world-models.md](02-world-models.md)
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
@@ -66,8 +68,11 @@
 - 시사저널e, 2026 게임산업 결산 (2026.12.22): https://www.sisajournal-e.com/news/articleView.html?idxno=425933
 - OpenAI, GPT-Ada 게임 제작 (2026.12.21): https://openai.com/index/next-generation-game-development/
 - 인벤, 디필레이드 (2026.12.16): https://www.inven.co.kr/webzine/news/?news=324628
+- Kotaku, [전망] 팀 스위니 에픽게임즈 대표, 2027년 게임업계 감원은 AI 전환에 실패한 회사에 몰릴 것 (2026.12.22): https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383
+- 게임메카, 5년 만든 인디 레이싱 게임, 생성형 AI로 20분 만에 복제돼 — 개발자 개발 중단 선언 (2026.12.21): https://www.gamemeca.com/en/view.php?gid=1786046
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: 국내 종사자 AI 사용률, GPT-Ada 제작 게임, 디필레이드 추가
+- 2026-12-23: AI 복제 게임 논란, 팀 스위니 전망 추가
