@@ -28,6 +28,7 @@
 - 미국: 뉴스위크가 OpenAI를 상대로 언론사를 대표하는 저작권 집단소송 제기(2026.12.17). 원고 주장 단계입니다.
 - 미국: RIAA 등 5개 단체가 AI 음악에 변조하기 어려운 메타데이터 표시를 의무화하자고 저작권청에 요청(2026.12.18). 답변 의견은 2027.1.29까지 받습니다.
 - 미국: 영화 '마이클'에 AI 더빙이 쓰였지만 업체가 제작진 명단에 없었다는 보도(2026.12.22). 익명 취재원에 바탕한 내용입니다.
+- 미국: 음악인 노조 AFM이 유니버설·워너 상대 소송에 스포티파이·TYGER AI 계약을 추가하겠다고 신청(2026.12.14, 12.23 보도). 음반사들은 반대했고 법원 판단 전입니다.
 - 인도: 델리 고등법원이 7월 가처분 단계에서 ChatGPT의 기사 학습을 사적 이용 예외로 봤고, 음반사들이 항소심 참여를 신청했습니다. 다음 심리는 2027.3.15입니다.
 - 게임 약관: 에픽게임즈는 포트나이트 등에서 뽑아낸 콘텐츠로 생성형 AI를 학습시키는 것을 계속 금지합니다.
 
@@ -55,6 +56,7 @@
 - 아주경제, 문체부, 문화기술 수요 290건 발굴 — 게임 세계관 유지·원곡 출처 확인 등 AI 과제 다수 (2026.12.22): https://www.ajunews.com/view/20261223083814248
 - The AI Musicpreneur, 미국 음반·음악인 단체, AI 음악에 지울 수 없는 표시 의무화 요청 (2026.12.18): https://www.aimusicpreneur.com/ai-music-news/copyright-office-ai-music-disclosure-riaa-sony-suno-filings-2026/
 - Variety, 라이언스게이트, 영화 '마이클' 재편집에 AI 더빙 활용 — 버라이어티 보도 (2026.12.22): https://au.variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-43963/
+- Music Business Worldwide, 미국 음악인 노조, 유니버설·워너 상대 AI 소송 확대 신청 — 스포티파이·TYGER 계약도 포함 (2026.12.23): https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/
 
 ## 업데이트 기록
 
@@ -62,3 +64,4 @@
 - 2026-12-22: 와이즈뮤직 소송, 인도 항소심, 에픽 약관 추가
 - 2026-12-23: 음저협 AI 활용 음악 등록 규정 추가
 - 2026-12-24: 뉴스위크 집단소송 추가 / 오후: 문화기술 수요 발굴, 미국 AI 음악 표시 요청, 영화 AI 더빙 보도 추가
+- 2026-12-25: 미국 음악인 노조 소송 확대 신청 추가

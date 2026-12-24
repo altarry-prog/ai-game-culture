@@ -41,6 +41,8 @@
 - 반대로 생성형 AI로 인디 게임을 짧은 시간에 베끼는 일도 논란입니다. 'SPGP 슈퍼 폴리곤 그랑프리' 개발자는 약 20분 만에 만든 복제 게임이 공개되자 정식판 출시 뒤 개발을 그만두겠다고 밝혔습니다(2026.12.21, 개발자 설명 기준).
 - [전망] 에픽게임즈 팀 스위니 대표는 2027년 감원이 AI 전환에 실패한 회사에 몰릴 것이라고 주장했습니다(2026.12.22 보도).
 - 패러독스는 직원의 생성형 AI 사용을 회사 방침으로 의무화했습니다(2026.12.18 보도). 12월 초에는 '크루세이더 킹즈 3' 확장팩에 쓴 AI 문구의 품질 문제로 책임자가 사과했습니다.
+- 캡콤 사장은 창작을 AI로 대신할 뜻이 없고 오류 점검·시험 플레이 같은 업무에 쓰겠다고 밝혔습니다(2026.12.24 보도).
+- 스팀 영어 이용평 508,192건 분석에서 생성형 AI 표시 게임의 추천율은 68.4%로, 절차적 생성 게임(86.3%)보다 낮았습니다(노스이스턴대 연구, 2026.12.24 보도).
 - 월드 모델(Genie 4)은 게임 엔진 없이 실시간으로 게임 같은 세계를 그립니다. → [02-world-models.md](02-world-models.md)
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
@@ -72,6 +74,8 @@
 - Kotaku, [전망] 팀 스위니 에픽게임즈 대표, 2027년 게임업계 감원은 AI 전환에 실패한 회사에 몰릴 것 (2026.12.22): https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383
 - 게임메카, 5년 만든 인디 레이싱 게임, 생성형 AI로 20분 만에 복제돼 — 개발자 개발 중단 선언 (2026.12.21): https://www.gamemeca.com/en/view.php?gid=1786046
 - GodisaGeek, 패러독스, 직원의 생성형 AI 사용 의무화 — 게임 매체 보도 (2026.12.18): https://godisageek.com/2026/12/mandatory-ai-use-workplace-paradox/
+- Beebom (교도통신 인터뷰 인용), 캡콤 사장 "창작을 AI로 대신할 뜻 없다" — 오류 점검·시험 플레이에만 활용 (2026.12.24): https://beebom.com/capcom-draws-line-on-ai-use-video-game/
+- 인벤 글로벌, 스팀 이용평 50만 건 분석 — 생성형 AI 표시 게임의 추천율 68.4%, 절차적 생성 게임은 86.3% (2026.12.24): https://invenglobal.com/articles/30476/lazy-and-soulless-northeastern-study-finds-steam-players-recommend-generative-ai-games-less
 
 ## 업데이트 기록
 
@@ -79,3 +83,4 @@
 - 2026-12-22: 국내 종사자 AI 사용률, GPT-Ada 제작 게임, 디필레이드 추가
 - 2026-12-23: AI 복제 게임 논란, 팀 스위니 전망 추가
 - 2026-12-24: 패러독스의 AI 사용 의무화 추가
+- 2026-12-25: 캡콤의 AI 활용 방침, 스팀 이용평 연구 추가
