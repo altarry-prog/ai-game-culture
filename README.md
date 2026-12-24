@@ -13,13 +13,13 @@
 - **2026-12-22** [게임개발] [국내 게임업계 종사자 88.2%가 업무에 AI 사용 — 콘진원 조사](https://www.sisajournal-e.com/news/articleView.html?idxno=425933)
 - **2026-12-22** [저작권·정책] [음저협, AI 활용 음악 등록 기준 통과 — 2027년 1월 4일부터 저작권료 길 열려](https://biz.heraldcorp.com/article/10977714)
 - **2026-12-22** [게임개발] [(전망) 팀 스위니 에픽게임즈 대표, 2027년 게임업계 감원은 AI 전환에 실패한 회사에 몰릴 것](https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383)
+- **2026-12-22** [영상·이미지] [라이언스게이트, 영화 '마이클' 재편집에 AI 더빙 활용 — 버라이어티 보도](https://au.variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-43963/)
+- **2026-12-22** [저작권·정책] [문체부, 문화기술 수요 290건 발굴 — 게임 세계관 유지·원곡 출처 확인 등 AI 과제 다수](https://www.ajunews.com/view/20261223083814248)
 - **2026-12-21** [게임개발] [OpenAI, GPT-Ada로 2주 만에 만든 게임 2종 공개](https://openai.com/index/next-generation-game-development/)
 - **2026-12-21** [저작권·정책] [에픽게임즈, 포트나이트 플레이 자료로 생성형 AI 학습 금지 조항 유지](https://winbuzzer.com/2026/12/21/epic-keeps-ban-on-training-generative-ai-with-fortnite-gameplay-content-xcxwbn)
 - **2026-12-21** [월드모델] [World Labs, 사진 한 장으로 3D 세계를 만드는 'Martel' 연구 공개](https://worldlabs.ai/blog/martel)
 - **2026-12-21** [게임개발] [5년 만든 인디 레이싱 게임, 생성형 AI로 20분 만에 복제돼 — 개발자 개발 중단 선언](https://www.gamemeca.com/en/view.php?gid=1786046)
-- **2026-12-18** [영상·이미지] [(전망) 할리우드의 AI 활용, 2027년에 본격화 — 더랩 연말 분석](https://www.thewrap.com/industry-news/tech/hollywood-ai-2026-review-2027-look-ahead-analysis/)
 - **2026-12-18** [저작권·정책] [와이즈뮤직, Anthropic과 Suno 상대로 저작권 소송 제기](https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/)
-- **2026-12-18** [영상·이미지] [애니플러스, 웹툰·제작사 15곳과 AI 애니메이션 공동 제작 협약](https://www.viva100.com/article/20261218500590)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
