@@ -37,6 +37,7 @@
 - Claude Fable 5 출시 때 연구자들이 프롬프트 하나로 플레이 가능한 게임을 만드는 시연이 소개됐습니다.
 - GDC 2026 Google 부스에서는 Gemini로 만든 게임을 체험할 수 있었습니다.
 - OpenAI는 GPT-Ada로 2주 만에 만든 게임 'CRITTERZ'와 'Bite Size Town'을 연구 미리보기로 소개했습니다(2026.12.21, 자체 발표).
+- OpenAI는 GPT-Ada로 만든 약 2분짜리 3D 애니메이션도 공개했습니다(2026.12.23, 자체 발표). 코드와 3D 도구로 만들어 캐릭터·배경·카메라를 따로 고칠 수 있습니다.
 - AI 사용 범위를 밝힌 1인 개발 게임 '디필레이드'가 스팀 매출 1위에 올랐습니다(2026.12).
 - 반대로 생성형 AI로 인디 게임을 짧은 시간에 베끼는 일도 논란입니다. 'SPGP 슈퍼 폴리곤 그랑프리' 개발자는 약 20분 만에 만든 복제 게임이 공개되자 정식판 출시 뒤 개발을 그만두겠다고 밝혔습니다(2026.12.21, 개발자 설명 기준).
 - [전망] 에픽게임즈 팀 스위니 대표는 2027년 감원이 AI 전환에 실패한 회사에 몰릴 것이라고 주장했습니다(2026.12.22 보도).
@@ -76,6 +77,7 @@
 - GodisaGeek, 패러독스, 직원의 생성형 AI 사용 의무화 — 게임 매체 보도 (2026.12.18): https://godisageek.com/2026/12/mandatory-ai-use-workplace-paradox/
 - Beebom (교도통신 인터뷰 인용), 캡콤 사장 "창작을 AI로 대신할 뜻 없다" — 오류 점검·시험 플레이에만 활용 (2026.12.24): https://beebom.com/capcom-draws-line-on-ai-use-video-game/
 - 인벤 글로벌, 스팀 이용평 50만 건 분석 — 생성형 AI 표시 게임의 추천율 68.4%, 절차적 생성 게임은 86.3% (2026.12.24): https://invenglobal.com/articles/30476/lazy-and-soulless-northeastern-study-finds-steam-players-recommend-generative-ai-games-less
+- AI타임스, OpenAI, GPT-Ada로 만든 약 2분짜리 '편집 가능한' 3D 애니메이션 공개 (2026.12.23): https://www.aitimes.com/news/articleView.html?idxno=218848
 
 ## 업데이트 기록
 
@@ -83,4 +85,4 @@
 - 2026-12-22: 국내 종사자 AI 사용률, GPT-Ada 제작 게임, 디필레이드 추가
 - 2026-12-23: AI 복제 게임 논란, 팀 스위니 전망 추가
 - 2026-12-24: 패러독스의 AI 사용 의무화 추가
-- 2026-12-25: 캡콤의 AI 활용 방침, 스팀 이용평 연구 추가
+- 2026-12-25: 캡콤의 AI 활용 방침, 스팀 이용평 연구 추가 / 오후: GPT-Ada 편집 가능 애니메이션 추가
