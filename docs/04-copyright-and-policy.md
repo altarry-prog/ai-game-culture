@@ -34,6 +34,8 @@
 - 미국: 음악출판사들이 Anthropic을 상대로 낸 관련 소송이 적어도 8건입니다(2026.12.24 보도). 콩코드 2차 소송의 기각 신청 기한은 2027.1.11입니다.
 - 미국: 소니뮤직과 Udio가 증거 자료 제출 기한 연장을 요청했습니다(2026.12.21 보도). 증언 조사는 아직 시작하지 않았습니다.
 - 인도: 델리 고등법원이 7월 가처분 단계에서 ChatGPT의 기사 학습을 사적 이용 예외로 봤고, 음반사들이 항소심 참여를 신청했습니다. 다음 심리는 2027.3.15입니다.
+- 대만: 지식재산국이 첫 '생성형 AI 저작권 지침 1.0'을 발표(2026.12.24). 학습 전 이용 허락, 침해 결과물 차단, 생성 기록 보관을 권고하며 법적 구속력은 없습니다.
+- 독일: 성우 약 1,500명이 넷플릭스 계약의 AI 복제·학습 조항에 항의했습니다. 2027년 1월 시행 노조 합의는 AI 복제에 별도 동의를 요구하지만 기존 녹음의 학습은 막지 않습니다(2026.12.27 보도).
 - 게임 약관: 에픽게임즈는 포트나이트 등에서 뽑아낸 콘텐츠로 생성형 AI를 학습시키는 것을 계속 금지합니다.
 
 ## 4. 도서관이 챙길 점
@@ -65,6 +67,8 @@
 - 콜로라도 공영라디오(CPR), Anthropic 저작권 합의금 15억 달러, 작가들에게 지급 시작 — 책 한 권당 약 3,000달러 (2026.12.24): https://cpr.org/2026/12/24/authors-begin-receiving-ai-theft-settlement-funds
 - Digital Music News, 음악출판사들의 Anthropic 상대 소송, 적어도 8건이 2027년으로 이어져 (2026.12.24): https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/
 - Law Commentary, 소니뮤직·Udio, AI 음악 소송에서 증거 자료 제출 기한 연장 요청 (2026.12.21): https://www.lawcommentary.com/articles/udio-sony-ai-music-copyright-lawsuit-data-extension
+- 자유시보, 대만 생성형 AI 저작권 지침 (2026.12.24): https://ec.ltn.com.tw/article/breakingnews/5682994
+- Emergent (BBC 보도 정리), 독일 성우와 넷플릭스 (2026.12.27): https://emergent.sh/news/german-voice-actors-challenge-netflix-ai-voice-cloning
 
 ## 업데이트 기록
 
@@ -74,3 +78,4 @@
 - 2026-12-24: 뉴스위크 집단소송 추가 / 오후: 문화기술 수요 발굴, 미국 AI 음악 표시 요청, 영화 AI 더빙 보도 추가
 - 2026-12-25: 미국 음악인 노조 소송 확대 신청 추가 / 오후: 앙트러프러너 대 Meta 약식판결 신청 추가
 - 2026-12-26: Anthropic 합의금 지급, 음악출판사 소송 일정, 소니–Udio 소송 추가
+- 2026-12-27: 대만 AI 저작권 지침, 독일 성우 계약 분쟁 추가

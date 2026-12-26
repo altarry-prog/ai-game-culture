@@ -45,6 +45,7 @@
 - 캡콤 사장은 창작을 AI로 대신할 뜻이 없고 오류 점검·시험 플레이 같은 업무에 쓰겠다고 밝혔습니다(2026.12.24 보도).
 - 스팀 영어 이용평 508,192건 분석에서 생성형 AI 표시 게임의 추천율은 68.4%로, 절차적 생성 게임(86.3%)보다 낮았습니다(노스이스턴대 연구, 2026.12.24 보도).
 - NVIDIA의 StreamRender-H3 연구(2026.12.23)는 규칙과 물리는 코드가, 화면은 영상 생성 모델이 맡습니다. GB200 8개로 경주 장면 하나만 시험한 단계입니다.
+- [전망] AI 코딩 도구로 1인이 약 1년 만에 만든 '슬롯 바운드'가 스팀에서 1주일에 20만 장 넘게 팔렸습니다. 2027년에는 중소 게임사 제작비 10% 세액공제가 시작되고 인디게임 예산이 138억 원으로 늘어납니다(지디넷코리아, 2026.12.25 보도).
 - 월드 모델(Genie 4)은 게임 엔진 없이 실시간으로 게임 같은 세계를 그립니다. → [02-world-models.md](02-world-models.md)
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
@@ -82,6 +83,7 @@
 - AI타임스, OpenAI, GPT-Ada로 만든 약 2분짜리 '편집 가능한' 3D 애니메이션 공개 (2026.12.23): https://www.aitimes.com/news/articleView.html?idxno=218848
 - Senrama, StreamRender-H3 (2026.12.23): https://senrama.com/articles/news/streamrender-h3-nvidia-code-game-engine-streaming-video-renderer/
 - Senrama, GameAsset-Tex-4B (2026.12.23): https://senrama.com/articles/news/gameasset-tex-4b-open-commercial-3d-texturing-12gb-gpu/
+- 지디넷코리아, 2027년 게임업계 전망 (2026.12.25): https://zdnet.co.kr/view/?no=20261223161012
 
 ## 업데이트 기록
 
@@ -91,3 +93,4 @@
 - 2026-12-24: 패러독스의 AI 사용 의무화 추가
 - 2026-12-25: 캡콤의 AI 활용 방침, 스팀 이용평 연구 추가 / 오후: GPT-Ada 편집 가능 애니메이션 추가
 - 2026-12-26: StreamRender-H3, GameAsset-Tex-4B 추가
+- 2026-12-27: 2027년 국내 게임업계 전망 추가
