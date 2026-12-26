@@ -22,6 +22,7 @@
 ## 3. 국내 사례
 
 - 국립중앙도서관 '해방의 소리, AI로 담다' 전시(2025.11~2026.6)
+- 실학박물관 기증유물 특별전 《전의이씨》 온라인 VR 공개(2026.12.22): 도록과 해설 자료에 근거해 답하는 대화형 AI 해설 제공
 - 국립중앙도서관, 저작권이 끝난 자료로 AI 학습용 데이터 구축 → [02-library-public/02-libraries-korea.md](https://github.com/altarry-prog/ai-library-public/blob/main/docs/02-libraries-korea.md)
 
 ## 4. 도서관 적용 아이디어 (제안)
@@ -41,7 +42,9 @@
 - SIGGRAPH 블로그, 고대 이집트 문자: https://blog.siggraph.org/2025/10/ai-ancient-egyptian-texts-siggraph-2025.html
 - CORDIS, 문화유산 색 복원: https://cordis.europa.eu/article/id/465720-applying-innovation-to-preserve-cultural-heritage-colour
 - 국립중앙도서관 전시 목록: https://nl.go.kr/NL/contents/N40800000000.do
+- KtN, 실학박물관 온라인 VR·AI 해설 (2026.12.22): https://www.k-trendynews.com/news/articleView.html?idxno=208187
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-26: 실학박물관 VR·AI 해설 추가

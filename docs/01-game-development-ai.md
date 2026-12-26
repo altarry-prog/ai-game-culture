@@ -44,6 +44,7 @@
 - 패러독스는 직원의 생성형 AI 사용을 회사 방침으로 의무화했습니다(2026.12.18 보도). 12월 초에는 '크루세이더 킹즈 3' 확장팩에 쓴 AI 문구의 품질 문제로 책임자가 사과했습니다.
 - 캡콤 사장은 창작을 AI로 대신할 뜻이 없고 오류 점검·시험 플레이 같은 업무에 쓰겠다고 밝혔습니다(2026.12.24 보도).
 - 스팀 영어 이용평 508,192건 분석에서 생성형 AI 표시 게임의 추천율은 68.4%로, 절차적 생성 게임(86.3%)보다 낮았습니다(노스이스턴대 연구, 2026.12.24 보도).
+- NVIDIA의 StreamRender-H3 연구(2026.12.23)는 규칙과 물리는 코드가, 화면은 영상 생성 모델이 맡습니다. GB200 8개로 경주 장면 하나만 시험한 단계입니다.
 - 월드 모델(Genie 4)은 게임 엔진 없이 실시간으로 게임 같은 세계를 그립니다. → [02-world-models.md](02-world-models.md)
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
@@ -53,6 +54,7 @@
 | 게임 엔진 | Godot(완전 무료 오픈소스), Phaser(웹브라우저용) |
 | 도트 그림 | Piskel, LibreSprite |
 | 캐릭터 이미지 생성 | ComfyUI + 공개 이미지 모델 (같은 캐릭터 유지에는 LoRA 학습) |
+| 3D 모델 채색 | GameAsset-Tex-4B (2026.12.23, 가중치 Apache 2.0, 그래픽 메모리 약 12GB) |
 | 가장 쉬운 길 | AI 코딩 도구에 캐릭터 그림을 주고 간단한 웹게임 제작 요청 |
 
 주의: 캐릭터 저작권 소재, 이미지 모델의 상업 이용 조건을 먼저 확인하세요.
@@ -78,6 +80,8 @@
 - Beebom (교도통신 인터뷰 인용), 캡콤 사장 "창작을 AI로 대신할 뜻 없다" — 오류 점검·시험 플레이에만 활용 (2026.12.24): https://beebom.com/capcom-draws-line-on-ai-use-video-game/
 - 인벤 글로벌, 스팀 이용평 50만 건 분석 — 생성형 AI 표시 게임의 추천율 68.4%, 절차적 생성 게임은 86.3% (2026.12.24): https://invenglobal.com/articles/30476/lazy-and-soulless-northeastern-study-finds-steam-players-recommend-generative-ai-games-less
 - AI타임스, OpenAI, GPT-Ada로 만든 약 2분짜리 '편집 가능한' 3D 애니메이션 공개 (2026.12.23): https://www.aitimes.com/news/articleView.html?idxno=218848
+- Senrama, StreamRender-H3 (2026.12.23): https://senrama.com/articles/news/streamrender-h3-nvidia-code-game-engine-streaming-video-renderer/
+- Senrama, GameAsset-Tex-4B (2026.12.23): https://senrama.com/articles/news/gameasset-tex-4b-open-commercial-3d-texturing-12gb-gpu/
 
 ## 업데이트 기록
 
@@ -86,3 +90,4 @@
 - 2026-12-23: AI 복제 게임 논란, 팀 스위니 전망 추가
 - 2026-12-24: 패러독스의 AI 사용 의무화 추가
 - 2026-12-25: 캡콤의 AI 활용 방침, 스팀 이용평 연구 추가 / 오후: GPT-Ada 편집 가능 애니메이션 추가
+- 2026-12-26: StreamRender-H3, GameAsset-Tex-4B 추가
