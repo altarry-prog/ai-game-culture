@@ -47,6 +47,8 @@
 - NVIDIA의 StreamRender-H3 연구(2026.12.23)는 규칙과 물리는 코드가, 화면은 영상 생성 모델이 맡습니다. GB200 8개로 경주 장면 하나만 시험한 단계입니다.
 - [전망] AI 코딩 도구로 1인이 약 1년 만에 만든 '슬롯 바운드'가 스팀에서 1주일에 20만 장 넘게 팔렸습니다. 2027년에는 중소 게임사 제작비 10% 세액공제가 시작되고 인디게임 예산이 138억 원으로 늘어납니다(지디넷코리아, 2026.12.25 보도).
 - 월드 모델(Genie 4)은 게임 엔진 없이 실시간으로 게임 같은 세계를 그립니다. → [02-world-models.md](02-world-models.md)
+- 2026년 스팀 신작은 3만 5,000개를 넘었고, 레딧 이용자 집계로 약 40%가 AI 사용을 표시했습니다(2025년 24%, 2024년 13.2%. 2026.12.27 보도, 공식 수치 아님).
+- 넥슨·넷마블·엔씨·크래프톤이 AI 전문가를 경영진에 앞세우고 전담 조직을 다시 짜고 있습니다(2026.12.28 보도).
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
 
@@ -84,6 +86,8 @@
 - Senrama, StreamRender-H3 (2026.12.23): https://senrama.com/articles/news/streamrender-h3-nvidia-code-game-engine-streaming-video-renderer/
 - Senrama, GameAsset-Tex-4B (2026.12.23): https://senrama.com/articles/news/gameasset-tex-4b-open-commercial-3d-texturing-12gb-gpu/
 - 지디넷코리아, 2027년 게임업계 전망 (2026.12.25): https://zdnet.co.kr/view/?no=20261223161012
+- TheGamer, 2026년 스팀 신작과 AI 표시 (2026.12.27): https://thegamer.com/steam-5-minute-verification-new-devs-2027-even-more-ai-slop
+- 이투데이(서플 게재), 게임사 AI 조직 재편 (2026.12.28): https://supple.kr/news/cmy6cdpzs0akuz2y9vbezke5e
 
 ## 업데이트 기록
 
@@ -94,3 +98,4 @@
 - 2026-12-25: 캡콤의 AI 활용 방침, 스팀 이용평 연구 추가 / 오후: GPT-Ada 편집 가능 애니메이션 추가
 - 2026-12-26: StreamRender-H3, GameAsset-Tex-4B 추가
 - 2026-12-27: 2027년 국내 게임업계 전망 추가
+- 2026-12-28: 스팀 신작 AI 표시 비율, 국내 게임사 AI 조직 재편 추가
