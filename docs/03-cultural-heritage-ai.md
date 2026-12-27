@@ -18,6 +18,7 @@
 - EU 연구 사업: AI 처리, 이미지 기반 렌더링, 3D 시각화로 고대 유물의 잃어버린 색 복원
 - 나폴리 국립고고학박물관 'Perceive Isis' Colours' 설치 작품
 - 오슬로 뭉크미술관 'Tiny Conservators': 가족 대상 게임형 보존 체험 전시
+- 카이로 아메리칸대·알왈리드 자선재단 Heritage.AI(2026.12.22 발표): 이집트·사우디 박물관과 18개월 동안 AI 기록·교육 협력
 
 ## 3. 국내 사례
 
@@ -43,8 +44,10 @@
 - CORDIS, 문화유산 색 복원: https://cordis.europa.eu/article/id/465720-applying-innovation-to-preserve-cultural-heritage-colour
 - 국립중앙도서관 전시 목록: https://nl.go.kr/NL/contents/N40800000000.do
 - KtN, 실학박물관 온라인 VR·AI 해설 (2026.12.22): https://www.k-trendynews.com/news/articleView.html?idxno=208187
+- SEE News, 카이로 아메리칸대, 이집트·사우디 문화유산을 AI로 기록하는 Heritage.AI 발표 (2026.12.22): https://see.news/auc-and-alwaleed-philanthropies-launch-heritageai-for-cultural-heritage
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-26: 실학박물관 VR·AI 해설 추가
+- 2026-12-27: Heritage.AI 추가

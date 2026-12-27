@@ -37,6 +37,7 @@
 - 대만: 지식재산국이 첫 '생성형 AI 저작권 지침 1.0'을 발표(2026.12.24). 학습 전 이용 허락, 침해 결과물 차단, 생성 기록 보관을 권고하며 법적 구속력은 없습니다.
 - 독일: 성우 약 1,500명이 넷플릭스 계약의 AI 복제·학습 조항에 항의했습니다. 2027년 1월 시행 노조 합의는 AI 복제에 별도 동의를 요구하지만 기존 녹음의 학습은 막지 않습니다(2026.12.27 보도).
 - 게임 약관: 에픽게임즈는 포트나이트 등에서 뽑아낸 콘텐츠로 생성형 AI를 학습시키는 것을 계속 금지합니다.
+- 미국: 앙트러프러너 소송 문서에서 Meta가 AI용 뉴스 이용 계약에 연 1억 달러 넘게 쓴다는 증언이 공개됐습니다(2026.12.25 보도). 한 계약은 실시간 이용(연 1,120만 달러)과 학습 등 이용(연 439만 달러)을 나눠 값을 매겼습니다.
 
 ## 4. 도서관이 챙길 점
 
@@ -69,6 +70,7 @@
 - Law Commentary, 소니뮤직·Udio, AI 음악 소송에서 증거 자료 제출 기한 연장 요청 (2026.12.21): https://www.lawcommentary.com/articles/udio-sony-ai-music-copyright-lawsuit-data-extension
 - 자유시보, 대만 생성형 AI 저작권 지침 (2026.12.24): https://ec.ltn.com.tw/article/breakingnews/5682994
 - Emergent (BBC 보도 정리), 독일 성우와 넷플릭스 (2026.12.27): https://emergent.sh/news/german-voice-actors-challenge-netflix-ai-voice-cloning
+- CTOL Digital (법원 문서 분석), Meta, AI용 뉴스 이용 계약에 연 1억 달러 넘게 지출 — 법원 문서로 드러나 (2026.12.25): https://ctol.digital/news/meta-ai-news-licensing-100-million-publisher-citation-economics-stock/
 
 ## 업데이트 기록
 
@@ -78,4 +80,4 @@
 - 2026-12-24: 뉴스위크 집단소송 추가 / 오후: 문화기술 수요 발굴, 미국 AI 음악 표시 요청, 영화 AI 더빙 보도 추가
 - 2026-12-25: 미국 음악인 노조 소송 확대 신청 추가 / 오후: 앙트러프러너 대 Meta 약식판결 신청 추가
 - 2026-12-26: Anthropic 합의금 지급, 음악출판사 소송 일정, 소니–Udio 소송 추가
-- 2026-12-27: 대만 AI 저작권 지침, 독일 성우 계약 분쟁 추가
+- 2026-12-27: 대만 AI 저작권 지침, 독일 성우 계약 분쟁 추가 / 오후: Meta 뉴스 이용 계약 규모 추가
