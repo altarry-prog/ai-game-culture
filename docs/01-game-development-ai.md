@@ -49,6 +49,9 @@
 - 월드 모델(Genie 4)은 게임 엔진 없이 실시간으로 게임 같은 세계를 그립니다. → [02-world-models.md](02-world-models.md)
 - 2026년 스팀 신작은 3만 5,000개를 넘었고, 레딧 이용자 집계로 약 40%가 AI 사용을 표시했습니다(2025년 24%, 2024년 13.2%. 2026.12.27 보도, 공식 수치 아님).
 - 넥슨·넷마블·엔씨·크래프톤이 AI 전문가를 경영진에 앞세우고 전담 조직을 다시 짜고 있습니다(2026.12.28 보도).
+- 경기콘텐츠진흥원이 중소 게임사 4곳의 AI 활용 과정을 담은 가이드북 4종을 공개했습니다(2026.12.28). 몽가는 3D 모델 439개 중 364개를 AI 도구로 만들었습니다.
+- 시연판을 낸 뒤 복제작이 나올까 걱정해 스팀 시연판을 내리거나 취소하는 인디 개발사가 나왔습니다(2026.12.28, 게임메카 보도).
+- 인디 개발사의 'Neushade' 엔진은 가중치 약 1만 개짜리 신경망으로 빛을 계산합니다. RTX 4070에서 초당 60장면은 개발자 주장입니다(2026.12.25 보도).
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
 
@@ -88,6 +91,9 @@
 - 지디넷코리아, 2027년 게임업계 전망 (2026.12.25): https://zdnet.co.kr/view/?no=20261223161012
 - TheGamer, 2026년 스팀 신작과 AI 표시 (2026.12.27): https://thegamer.com/steam-5-minute-verification-new-devs-2027-even-more-ai-slop
 - 이투데이(서플 게재), 게임사 AI 조직 재편 (2026.12.28): https://supple.kr/news/cmy6cdpzs0akuz2y9vbezke5e
+- 인벤, 경기콘텐츠진흥원 게임 개발 AI 가이드북 (2026.12.28): https://www.inven.co.kr/webzine/news/?news=324979
+- 게임메카, 시연판 복제 우려 (2026.12.28): https://www.gamemeca.com/en/view.php?gid=1786457
+- Wccftech, Neushade 엔진 (2026.12.25): https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/
 
 ## 업데이트 기록
 
@@ -99,3 +105,4 @@
 - 2026-12-26: StreamRender-H3, GameAsset-Tex-4B 추가
 - 2026-12-27: 2027년 국내 게임업계 전망 추가
 - 2026-12-28: 스팀 신작 AI 표시 비율, 국내 게임사 AI 조직 재편 추가
+- 2026-12-29: 경기콘텐츠진흥원 가이드북, 시연판 복제 우려, Neushade 엔진 추가

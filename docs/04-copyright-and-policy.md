@@ -39,6 +39,7 @@
 - 게임 약관: 에픽게임즈는 포트나이트 등에서 뽑아낸 콘텐츠로 생성형 AI를 학습시키는 것을 계속 금지합니다.
 - 게임 모드·이식: AI 에이전트로 만든 게임 합성 모드가 퍼졌고, 테이크투는 비공식 GTA 6 PC 이식을 막으려고 깃허브 저장소 3,007개를 저작권 신고로 내렸습니다(2026.12.27 보도).
 - 미국: 앙트러프러너 소송 문서에서 Meta가 AI용 뉴스 이용 계약에 연 1억 달러 넘게 쓴다는 증언이 공개됐습니다(2026.12.25 보도). 한 계약은 실시간 이용(연 1,120만 달러)과 학습 등 이용(연 439만 달러)을 나눠 값을 매겼습니다.
+- 일본 작품: AI로 만든 '귀멸의 칼날' 103분 팬 영화가 조회 수 1,700만을 넘긴 뒤 권리자 신고로 X에서 내려갔습니다(2026.12.28 보도).
 
 ## 4. 도서관이 챙길 점
 
@@ -73,6 +74,7 @@
 - Emergent (BBC 보도 정리), 독일 성우와 넷플릭스 (2026.12.27): https://emergent.sh/news/german-voice-actors-challenge-netflix-ai-voice-cloning
 - CTOL Digital (법원 문서 분석), Meta, AI용 뉴스 이용 계약에 연 1억 달러 넘게 지출 — 법원 문서로 드러나 (2026.12.25): https://ctol.digital/news/meta-ai-news-licensing-100-million-publisher-citation-economics-stock/
 - Decrypt, 2026년 게임과 AI 결산 (2026.12.27): https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game
+- TheWrap, '귀멸의 칼날' AI 팬 영화 삭제 (2026.12.28): https://thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown
 
 ## 업데이트 기록
 
@@ -84,3 +86,4 @@
 - 2026-12-26: Anthropic 합의금 지급, 음악출판사 소송 일정, 소니–Udio 소송 추가
 - 2026-12-27: 대만 AI 저작권 지침, 독일 성우 계약 분쟁 추가 / 오후: Meta 뉴스 이용 계약 규모 추가
 - 2026-12-28: AI 게임 모드와 테이크투 저작권 신고 추가
+- 2026-12-29: '귀멸의 칼날' AI 팬 영화 삭제 추가
