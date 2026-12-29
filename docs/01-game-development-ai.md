@@ -52,6 +52,9 @@
 - 경기콘텐츠진흥원이 중소 게임사 4곳의 AI 활용 과정을 담은 가이드북 4종을 공개했습니다(2026.12.28). 몽가는 3D 모델 439개 중 364개를 AI 도구로 만들었습니다.
 - 시연판을 낸 뒤 복제작이 나올까 걱정해 스팀 시연판을 내리거나 취소하는 인디 개발사가 나왔습니다(2026.12.28, 게임메카 보도).
 - 인디 개발사의 'Neushade' 엔진은 가중치 약 1만 개짜리 신경망으로 빛을 계산합니다. RTX 4070에서 초당 60장면은 개발자 주장입니다(2026.12.25 보도).
+- AI 사용 공개를 둘러싼 논란: 'Marbles on Stream'은 AI 그림 사용을 뒤늦게 밝힌 뒤 최근 이용평이 '압도적으로 부정적'이 됐고(2026.12.29), '테이블탑 시뮬레이터' 개발사는 코드에만 AI를 쓴다고 해명했습니다(2026.12.28 보도).
+- '드로우 어 라이'는 AI 복제를 막으려고 스팀(2027.1.14 예정)보다 로블록스에 공식판을 먼저 냈습니다(2026.12.29 보도).
+- 베인앤드컴퍼니 조사에서 AI 콘텐츠를 거부하는 미국 소비자가 27%에서 38%로 늘었습니다. 모바일 게임 이용자는 27%, 콘솔은 31%로 낮은 편입니다(2026.12.27 보도).
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
 
@@ -94,6 +97,10 @@
 - 인벤, 경기콘텐츠진흥원 게임 개발 AI 가이드북 (2026.12.28): https://www.inven.co.kr/webzine/news/?news=324979
 - 게임메카, 시연판 복제 우려 (2026.12.28): https://www.gamemeca.com/en/view.php?gid=1786457
 - Wccftech, Neushade 엔진 (2026.12.25): https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/
+- 게임메카, 'Marbles on Stream' AI 사용 공개 (2026.12.29): https://www.gamemeca.com/view.php?gid=1786540
+- 게임메카, '드로우 어 라이' 로블록스 선공개 (2026.12.29): https://www.gamemeca.com/view.php?gid=1786525
+- PC Gamer, 테이블탑 시뮬레이터 AI 입장문 (2026.12.28): https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/
+- GAMINGbible, AI 콘텐츠 거부감 조사 (2026.12.27): https://www.gamingbible.com/news/study-reveals-ai-generated-games-resistance-834696-20261227
 
 ## 업데이트 기록
 
@@ -105,4 +112,4 @@
 - 2026-12-26: StreamRender-H3, GameAsset-Tex-4B 추가
 - 2026-12-27: 2027년 국내 게임업계 전망 추가
 - 2026-12-28: 스팀 신작 AI 표시 비율, 국내 게임사 AI 조직 재편 추가
-- 2026-12-29: 경기콘텐츠진흥원 가이드북, 시연판 복제 우려, Neushade 엔진 추가
+- 2026-12-29: 경기콘텐츠진흥원 가이드북, 시연판 복제 우려, Neushade 엔진 추가 / 오후: AI 사용 공개 논란, 로블록스 선출시, 소비자 거부감 조사 추가

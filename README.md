@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-29** [게임개발] [뒤늦게 AI 그림 사용을 밝힌 레이싱 게임 'Marbles on Stream', 최근 이용평 '압도적으로 부정적'](https://www.gamemeca.com/view.php?gid=1786540)
+- **2026-12-29** [게임개발] [인디 게임 '드로우 어 라이', AI 복제를 막으려 스팀보다 로블록스에 먼저 출시](https://www.gamemeca.com/view.php?gid=1786525)
+- **2026-12-28** [게임개발] ['테이블탑 시뮬레이터' 개발사, 코드 작성에만 AI 사용 — 그림·모델 의혹은 부인](https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/)
+- **2026-12-28** [저작권·정책] [미국 법원, 음악인 노조의 AI 소송 확대 신청 일단 기각 — 소송 각하 여부부터 판단](https://www.lawcommentary.com/articles/musicians-union-universal-warner-ai-lawsuit-spotify)
 - **2026-12-28** [게임개발] [경기콘텐츠진흥원, 중소 게임사의 AI 활용법 담은 가이드북 4종 공개](https://www.inven.co.kr/webzine/news/?news=324979)
 - **2026-12-28** [저작권·정책] [AI로 만든 '귀멸의 칼날' 103분 팬 영화, 저작권 신고로 X에서 내려가 — 소니 조치로 보도](https://thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown)
 - **2026-12-28** [게임개발] [게임 시연판만 내도 AI로 베낄까 걱정 — 인디 개발사들, 스팀 시연판 공개 접기도](https://www.gamemeca.com/en/view.php?gid=1786457)
 - **2026-12-28** [출판·음악] [유튜브 배경음악·그림 채널, 'AI 안 씀'을 내세워 차별화](https://fastcompanyme.com/technology/youtubes-ambient-music-scene-has-a-new-selling-point-no-ai/)
 - **2026-12-28** [영상·이미지] [넷플릭스, 데이비드 핀처 새 영화에서 AI 오류로 놀림받은 장면 조용히 수정](https://yahoo.com/entertainment/movies/articles/netflix-quietly-removed-widely-mocked-191017133.html)
 - **2026-12-28** [게임개발] [넥슨·넷마블·엔씨·크래프톤, AI 전문가를 경영 앞자리에 — AI 전환 조직 재편](https://supple.kr/news/cmy6cdpzs0akuz2y9vbezke5e)
-- **2026-12-27** [게임개발] [올해 스팀 신작 3만 5,000개 넘어 — 약 40%가 AI 사용 표시, 이용자 집계](https://thegamer.com/steam-5-minute-verification-new-devs-2027-even-more-ai-slop)
-- **2026-12-27** [저작권·정책] [AI 에이전트로 만든 게임 합성 모드 확산 — 권리 침해 논란도 커져](https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game)
-- **2026-12-27** [저작권·정책] [독일 성우들, 넷플릭스의 AI 목소리 복제·학습 조항에 반발 — 소송도 진행](https://emergent.sh/news/german-voice-actors-challenge-netflix-ai-voice-cloning)
-- **2026-12-25** [게임개발] [인디 개발사, 작은 신경망으로 빛을 계산하는 게임 엔진 'Neushade' 시연 — RTX 4070에서 초당 60장면 주장](https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
