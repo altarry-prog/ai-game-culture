@@ -3,23 +3,23 @@
 게임 개발, 월드 모델, 문화유산 복원, 창작 도구, 저작권 정책 소식을 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-game-culture/
-- **마지막 갱신**: 2026-12-29
+- **마지막 갱신**: 2026-12-30
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
-- **2026-12-29** [게임개발] [뒤늦게 AI 그림 사용을 밝힌 레이싱 게임 'Marbles on Stream', 최근 이용평 '압도적으로 부정적'](https://www.gamemeca.com/view.php?gid=1786540)
+- **2026-12-29** [영상·이미지] [Sand AI, 소리까지 함께 만드는 4,820억 매개변수 영상 모델 MAGI-2 가중치 공개 — 비상업용](https://neurohive.io/en/news/magi-2-open-video-model-with-audio/)
+- **2026-12-29** [저작권·정책] [플레이스테이션, 이용자 개인정보로 AI를 학습할 수 있게 약관 변경 — 석 달 뒤에야 안내 메일](https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out)
+- **2026-12-29** [게임개발] [국내 게임 이용자 54.5% "AI로 만든 게임, 별로 신경 안 써" — 콘진원 이용자 조사](https://biz.heraldcorp.com/article/10982611)
 - **2026-12-29** [게임개발] [인디 게임 '드로우 어 라이', AI 복제를 막으려 스팀보다 로블록스에 먼저 출시](https://www.gamemeca.com/view.php?gid=1786525)
-- **2026-12-28** [게임개발] ['테이블탑 시뮬레이터' 개발사, 코드 작성에만 AI 사용 — 그림·모델 의혹은 부인](https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/)
+- **2026-12-29** [게임개발] [뒤늦게 AI 그림 사용을 밝힌 레이싱 게임 'Marbles on Stream', 최근 이용평 '압도적으로 부정적'](https://www.gamemeca.com/view.php?gid=1786540)
+- **2026-12-28** [출판·음악] [음원 서비스 타이달, 90일간 들어온 곡의 43%가 완전한 AI 생성곡 — 목록에서 삭제](https://artsandvoices.com/articles/43-of-tracks-sent-to-tidal-were-ai-generated-tidal-removed-them)
 - **2026-12-28** [저작권·정책] [미국 법원, 음악인 노조의 AI 소송 확대 신청 일단 기각 — 소송 각하 여부부터 판단](https://www.lawcommentary.com/articles/musicians-union-universal-warner-ai-lawsuit-spotify)
-- **2026-12-28** [게임개발] [경기콘텐츠진흥원, 중소 게임사의 AI 활용법 담은 가이드북 4종 공개](https://www.inven.co.kr/webzine/news/?news=324979)
-- **2026-12-28** [저작권·정책] [AI로 만든 '귀멸의 칼날' 103분 팬 영화, 저작권 신고로 X에서 내려가 — 소니 조치로 보도](https://thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown)
-- **2026-12-28** [게임개발] [게임 시연판만 내도 AI로 베낄까 걱정 — 인디 개발사들, 스팀 시연판 공개 접기도](https://www.gamemeca.com/en/view.php?gid=1786457)
-- **2026-12-28** [출판·음악] [유튜브 배경음악·그림 채널, 'AI 안 씀'을 내세워 차별화](https://fastcompanyme.com/technology/youtubes-ambient-music-scene-has-a-new-selling-point-no-ai/)
+- **2026-12-28** [게임개발] ['테이블탑 시뮬레이터' 개발사, 코드 작성에만 AI 사용 — 그림·모델 의혹은 부인](https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/)
 - **2026-12-28** [영상·이미지] [넷플릭스, 데이비드 핀처 새 영화에서 AI 오류로 놀림받은 장면 조용히 수정](https://yahoo.com/entertainment/movies/articles/netflix-quietly-removed-widely-mocked-191017133.html)
-- **2026-12-28** [게임개발] [넥슨·넷마블·엔씨·크래프톤, AI 전문가를 경영 앞자리에 — AI 전환 조직 재편](https://supple.kr/news/cmy6cdpzs0akuz2y9vbezke5e)
+- **2026-12-28** [출판·음악] [유튜브 배경음악·그림 채널, 'AI 안 씀'을 내세워 차별화](https://fastcompanyme.com/technology/youtubes-ambient-music-scene-has-a-new-selling-point-no-ai/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

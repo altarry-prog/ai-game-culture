@@ -41,6 +41,8 @@
 - 미국: 앙트러프러너 소송 문서에서 Meta가 AI용 뉴스 이용 계약에 연 1억 달러 넘게 쓴다는 증언이 공개됐습니다(2026.12.25 보도). 한 계약은 실시간 이용(연 1,120만 달러)과 학습 등 이용(연 439만 달러)을 나눠 값을 매겼습니다.
 - 일본 작품: AI로 만든 '귀멸의 칼날' 103분 팬 영화가 조회 수 1,700만을 넘긴 뒤 권리자 신고로 X에서 내려갔습니다(2026.12.28 보도).
 - 미국: 법원이 음악인 노조 AFM의 소송 확대 신청을 일단 기각했습니다(2026.12.21 접수). 각하 신청을 먼저 판단하며, 노조는 다시 신청할 수 있습니다.
+- 게임 이용자 정보: 플레이스테이션 개인정보 방침(2026.9.29 적용)이 개인정보의 AI 학습 이용을 허용했습니다. 거부 항목이 없고, 안내 메일은 12월 성탄절 무렵에 갔습니다.
+- 음원 서비스: 타이달이 90일간 들어온 곡의 43%를 완전한 AI 생성곡으로 판단하고, 그런 곡을 목록에서 내렸습니다(2026.12.28 보도, 자체 점검).
 
 ## 4. 도서관이 챙길 점
 
@@ -77,6 +79,8 @@
 - Decrypt, 2026년 게임과 AI 결산 (2026.12.27): https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game
 - TheWrap, '귀멸의 칼날' AI 팬 영화 삭제 (2026.12.28): https://thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown
 - Law Commentary, 음악인 노조 소송 확대 신청 기각 (2026.12.28): https://www.lawcommentary.com/articles/musicians-union-universal-warner-ai-lawsuit-spotify
+- The Next Web, 플레이스테이션 AI 학습 방침 (2026.12.29): https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out
+- Arts & Voices, 타이달 AI 생성곡 삭제 (2026.12.28): https://artsandvoices.com/articles/43-of-tracks-sent-to-tidal-were-ai-generated-tidal-removed-them
 
 ## 업데이트 기록
 
@@ -89,3 +93,4 @@
 - 2026-12-27: 대만 AI 저작권 지침, 독일 성우 계약 분쟁 추가 / 오후: Meta 뉴스 이용 계약 규모 추가
 - 2026-12-28: AI 게임 모드와 테이크투 저작권 신고 추가
 - 2026-12-29: '귀멸의 칼날' AI 팬 영화 삭제 추가 / 오후: 음악인 노조 소송 확대 신청 기각 추가
+- 2026-12-30: 플레이스테이션 AI 학습 방침, 타이달 AI 생성곡 삭제 추가
