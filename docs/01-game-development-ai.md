@@ -56,6 +56,8 @@
 - '드로우 어 라이'는 AI 복제를 막으려고 스팀(2027.1.14 예정)보다 로블록스에 공식판을 먼저 냈습니다(2026.12.29 보도).
 - 베인앤드컴퍼니 조사에서 AI 콘텐츠를 거부하는 미국 소비자가 27%에서 38%로 늘었습니다. 모바일 게임 이용자는 27%, 콘솔은 31%로 낮은 편입니다(2026.12.27 보도).
 - 콘진원 2026 게임이용자 조사(4,931명): AI로 만든 게임에 긍정 31.6%, 부정 13.9%, 별로 신경 쓰지 않음 54.5%(2026.12.28 발표, 헤럴드경제 보도).
+- 콘진원 해외 이용자 조사(1만 명, 2026.7.14~8.21): AI가 게임을 더 좋게 할 것 56.8%, 부정적 영향 13.8%(2026.12.30 보도).
+- 포켓페어 배급 책임자는 스팀이 생성형 AI 게임을 받되 AI 표시와 거르기 기능을 강화해야 한다고 말했습니다(2026.12.30 보도). 포켓페어 배급 부문은 그런 게임을 지원하지 않습니다.
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
 
@@ -103,6 +105,8 @@
 - PC Gamer, 테이블탑 시뮬레이터 AI 입장문 (2026.12.28): https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/
 - GAMINGbible, AI 콘텐츠 거부감 조사 (2026.12.27): https://www.gamingbible.com/news/study-reveals-ai-generated-games-resistance-834696-20261227
 - 헤럴드경제, 콘진원 게임이용자 조사 (2026.12.29): https://biz.heraldcorp.com/article/10982611
+- 아주프레스, 게임사와 AI 복제·해외 이용자 조사 (2026.12.30): https://www.ajupress.com/view/20261230134219020
+- Zero1Gaming, 포켓페어의 스팀 AI 표시 의견 (2026.12.30): https://zero1gaming.io/news/pocketpair-publishing-lead-steam-ai-disclosures-ban
 
 ## 업데이트 기록
 
@@ -115,4 +119,4 @@
 - 2026-12-27: 2027년 국내 게임업계 전망 추가
 - 2026-12-28: 스팀 신작 AI 표시 비율, 국내 게임사 AI 조직 재편 추가
 - 2026-12-29: 경기콘텐츠진흥원 가이드북, 시연판 복제 우려, Neushade 엔진 추가 / 오후: AI 사용 공개 논란, 로블록스 선출시, 소비자 거부감 조사 추가
-- 2026-12-30: 콘진원 게임이용자 조사 추가
+- 2026-12-30: 콘진원 게임이용자 조사 추가 / 오후: 콘진원 해외 이용자 조사, 포켓페어 의견 추가

@@ -12,6 +12,7 @@
 | 2026.11.12 | **2026 서울 저작권 포럼** | 저작권 등록 때 **AI 사용 여부와 활용 범위를 밝히도록** 시행령·시행규칙 개정 추진 발표 |
 | 2026.12.22 | 한국음악저작권협회(민간 단체) AI 활용 음악 등록 규정 | 영역별로 사람의 주도적 창작 필요, AI 사용 내용 신고. 2027.1.4 시행 |
 | 2026.12.22 | 문화기술 얼라이언스 세미나 | 기술 수요 290건 발굴. 2028년 신규 연구개발과 제5차 문화기술 기본계획에 반영 예정 |
+| 2026.12.29 | 한국저작권보호원 영문 '2026 KCOPA REPORT' 발간 | AI 저작권 기준, AI 생성물 식별, 자료 수집·지식 증류 쟁점 등. 누리집 무료 공개 |
 
 - 안내서는 저작권위원회 누리집에서 볼 수 있습니다.
 - 서울 저작권 포럼에서는 미국 판결도 소개됐습니다: 합법적으로 얻은 저작물의 학습은 공정이용이 될 수 있지만, 불법 복제물 이용은 침해로 본 판단(Anthropic 사건).
@@ -81,6 +82,7 @@
 - Law Commentary, 음악인 노조 소송 확대 신청 기각 (2026.12.28): https://www.lawcommentary.com/articles/musicians-union-universal-warner-ai-lawsuit-spotify
 - The Next Web, 플레이스테이션 AI 학습 방침 (2026.12.29): https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out
 - Arts & Voices, 타이달 AI 생성곡 삭제 (2026.12.28): https://artsandvoices.com/articles/43-of-tracks-sent-to-tidal-were-ai-generated-tidal-removed-them
+- 한국경제TV, 2026 KCOPA REPORT (2026.12.30): https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300135
 
 ## 업데이트 기록
 
@@ -93,4 +95,4 @@
 - 2026-12-27: 대만 AI 저작권 지침, 독일 성우 계약 분쟁 추가 / 오후: Meta 뉴스 이용 계약 규모 추가
 - 2026-12-28: AI 게임 모드와 테이크투 저작권 신고 추가
 - 2026-12-29: '귀멸의 칼날' AI 팬 영화 삭제 추가 / 오후: 음악인 노조 소송 확대 신청 기각 추가
-- 2026-12-30: 플레이스테이션 AI 학습 방침, 타이달 AI 생성곡 삭제 추가
+- 2026-12-30: 플레이스테이션 AI 학습 방침, 타이달 AI 생성곡 삭제 추가 / 오후: KCOPA REPORT 추가

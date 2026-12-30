@@ -38,6 +38,7 @@
 
 - World Labs **Martel** (2026.12.21, 연구 공개): 이미지 한 장으로 유지되는 3D 세계를 만들어 가우시안 스플랫·메시로 출력합니다. 10미터 구역 하나에 약 1분(회사 발표).
 - 텐센트 **HY World 3** (2026.12.21): 글·사진으로 3D 장면을 만들고, AI 에이전트가 부품별로 나눠 물건을 바꿉니다. 공개 가중치는 확인되지 않았습니다.
+- **TerraWeld** (2026.12.29 소개, 연구): AI가 만든 파노라마 12장을 맞추고 고쳐 하나의 3D 가우시안 장면으로 합칩니다. RTX 4090 한 장에서 장면당 약 317초가 걸립니다(논문 기준).
 
 ## 3. 영상 생성과의 관계
 
@@ -61,9 +62,11 @@
 - Let's Data Science (The Verge 인용): https://letsdatascience.com/news/google-announces-genie-4-world-model-with-audio-and-real-tim-63c42848
 - World Labs, World Labs, 사진 한 장으로 3D 세계를 만드는 'Martel' 연구 공개 (2026.12.21): https://worldlabs.ai/blog/martel
 - Senrama, 텐센트 HY World 3 (2026.12.21): https://senrama.com/articles/news/tencent-hy-world-3-editable-3d-worlds-agent-composer/
+- AI Weekly, TerraWeld (2026.12.29): https://aiweekly.co/alerts/terraweld-builds-3d-gaussian-scenes-from-sparse-panoramas
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-23: World Labs Martel 추가
 - 2026-12-26: 텐센트 HY World 3 추가
+- 2026-12-30: TerraWeld 추가
