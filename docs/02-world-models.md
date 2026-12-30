@@ -44,6 +44,8 @@
 
 → [01-core-tech/04-multimodal-video.md](https://github.com/altarry-prog/ai-core-tech/blob/main/docs/04-multimodal-video.md)
 
+- 영상 생성 쪽에서는 Sand AI의 MAGI-2.5(2026.12.28)가 참고 이미지·영상·소리를 70개까지 받아 1080p 영상을 최대 30초 만듭니다. Higgsfield에서만 쓸 수 있고 독립 평가는 아직 없습니다.
+
 ## 4. 도서관·문화 프로그램 아이디어 (제안)
 
 - 고전 문학 속 장소를 걸어 보는 체험형 독서 프로그램 (저작권이 끝난 작품)
@@ -63,6 +65,7 @@
 - World Labs, World Labs, 사진 한 장으로 3D 세계를 만드는 'Martel' 연구 공개 (2026.12.21): https://worldlabs.ai/blog/martel
 - Senrama, 텐센트 HY World 3 (2026.12.21): https://senrama.com/articles/news/tencent-hy-world-3-editable-3d-worlds-agent-composer/
 - AI Weekly, TerraWeld (2026.12.29): https://aiweekly.co/alerts/terraweld-builds-3d-gaussian-scenes-from-sparse-panoramas
+- Higgsfield, MAGI-2.5 소개 (2026.12.28): https://higgsfield.ai/blog/magi-2-5-on-higgsfield
 
 ## 업데이트 기록
 
@@ -70,3 +73,4 @@
 - 2026-12-23: World Labs Martel 추가
 - 2026-12-26: 텐센트 HY World 3 추가
 - 2026-12-30: TerraWeld 추가
+- 2026-12-31: MAGI-2.5 추가

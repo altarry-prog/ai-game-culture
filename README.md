@@ -3,7 +3,7 @@
 게임 개발, 월드 모델, 문화유산 복원, 창작 도구, 저작권 정책 소식을 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-game-culture/
-- **마지막 갱신**: 2026-12-30
+- **마지막 갱신**: 2026-12-31
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
@@ -19,7 +19,7 @@
 - **2026-12-29** [게임개발] [국내 게임 이용자 54.5% "AI로 만든 게임, 별로 신경 안 써" — 콘진원 이용자 조사](https://biz.heraldcorp.com/article/10982611)
 - **2026-12-29** [게임개발] [인디 게임 '드로우 어 라이', AI 복제를 막으려 스팀보다 로블록스에 먼저 출시](https://www.gamemeca.com/view.php?gid=1786525)
 - **2026-12-29** [게임개발] [뒤늦게 AI 그림 사용을 밝힌 레이싱 게임 'Marbles on Stream', 최근 이용평 '압도적으로 부정적'](https://www.gamemeca.com/view.php?gid=1786540)
-- **2026-12-28** [출판·음악] [음원 서비스 타이달, 90일간 들어온 곡의 43%가 완전한 AI 생성곡 — 목록에서 삭제](https://artsandvoices.com/articles/43-of-tracks-sent-to-tidal-were-ai-generated-tidal-removed-them)
+- **2026-12-28** [영상·이미지] [Sand AI 새 영상 모델 MAGI-2.5 공개 — 참고 자료를 한 번에 70개까지, 1080p 최대 30초](https://higgsfield.ai/blog/magi-2-5-on-higgsfield)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
