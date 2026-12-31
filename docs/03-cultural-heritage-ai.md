@@ -24,6 +24,7 @@
 
 - 국립중앙도서관 '해방의 소리, AI로 담다' 전시(2025.11~2026.6)
 - 실학박물관 기증유물 특별전 《전의이씨》 온라인 VR 공개(2026.12.22): 도록과 해설 자료에 근거해 답하는 대화형 AI 해설 제공
+- 국가유산청 경복궁 AI 해설 시범 운영(2026.12.30 시작): QR코드로 4개 언어·수준별 해설과 질문 답변. 2027년 4월 다른 궁궐과 종묘, 12월까지 조선왕릉으로 확대 계획
 - 국립중앙도서관, 저작권이 끝난 자료로 AI 학습용 데이터 구축 → [02-library-public/02-libraries-korea.md](https://github.com/altarry-prog/ai-library-public/blob/main/docs/02-libraries-korea.md)
 
 ## 4. 도서관 적용 아이디어 (제안)
@@ -45,9 +46,11 @@
 - 국립중앙도서관 전시 목록: https://nl.go.kr/NL/contents/N40800000000.do
 - KtN, 실학박물관 온라인 VR·AI 해설 (2026.12.22): https://www.k-trendynews.com/news/articleView.html?idxno=208187
 - SEE News, 카이로 아메리칸대, 이집트·사우디 문화유산을 AI로 기록하는 Heritage.AI 발표 (2026.12.22): https://see.news/auc-and-alwaleed-philanthropies-launch-heritageai-for-cultural-heritage
+- 매일일보, 경복궁 AI 해설 (2026.12.31): https://www.m-i.kr/news/articleView.html?idxno=2037160
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-26: 실학박물관 VR·AI 해설 추가
 - 2026-12-27: Heritage.AI 추가
+- 2027-01-01: 경복궁 AI 해설 시범 운영 추가

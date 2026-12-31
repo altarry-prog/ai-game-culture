@@ -3,13 +3,16 @@
 게임 개발, 월드 모델, 문화유산 복원, 창작 도구, 저작권 정책 소식을 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-game-culture/
-- **마지막 갱신**: 2026-12-31
+- **마지막 갱신**: 2027-01-01
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-31** [게임개발] [팀 스위니 에픽게임즈 대표 "AI가 기존 게임 개발을 대신할 수준 — 적응할 시간은 몇 달" 주장](https://www.inven.co.kr/webzine/news/?news=325064)
+- **2026-12-31** [출판·음악] [스포티파이 인기 AI 가수 18팀, 반년 새 월간 청취자 약 3분의 2 감소](https://digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months)
+- **2026-12-31** [문화유산] [국가유산청, 경복궁에서 AI 해설 시범 운영 — QR코드로 4개 언어, 수준별 해설](https://www.m-i.kr/news/articleView.html?idxno=2037160)
 - **2026-12-31** [저작권·정책] [문체부·한국저작권위원회, '생성형 AI 저작권 상담사례집' 발간 — 실제 질문에 법률 해설 붙여](https://www.ddaily.co.kr/page/view/2026123109441288413)
 - **2026-12-30** [게임개발] [해외 게임 이용자 56.8% "AI가 게임을 더 좋게 할 것" — 부정적 예상은 13.8%, 콘진원 1만 명 조사](https://www.ajupress.com/view/20261230134219020)
 - **2026-12-30** [게임개발] [포켓페어 배급 책임자 "스팀은 생성형 AI 게임도 받아야" — 대신 AI 표시와 거르기 기능 강화 주장](https://zero1gaming.io/news/pocketpair-publishing-lead-steam-ai-disclosures-ban)
@@ -17,9 +20,6 @@
 - **2026-12-29** [저작권·정책] [한국저작권보호원, AI 저작권 쟁점 담은 영문 보고서 '2026 KCOPA REPORT' 발간](https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300135)
 - **2026-12-29** [영상·이미지] [Sand AI, 소리까지 함께 만드는 4,820억 매개변수 영상 모델 MAGI-2 가중치 공개 — 비상업용](https://neurohive.io/en/news/magi-2-open-video-model-with-audio/)
 - **2026-12-29** [저작권·정책] [플레이스테이션, 이용자 개인정보로 AI를 학습할 수 있게 약관 변경 — 석 달 뒤에야 안내 메일](https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out)
-- **2026-12-29** [게임개발] [국내 게임 이용자 54.5% "AI로 만든 게임, 별로 신경 안 써" — 콘진원 이용자 조사](https://biz.heraldcorp.com/article/10982611)
-- **2026-12-29** [게임개발] [인디 게임 '드로우 어 라이', AI 복제를 막으려 스팀보다 로블록스에 먼저 출시](https://www.gamemeca.com/view.php?gid=1786525)
-- **2026-12-29** [게임개발] [뒤늦게 AI 그림 사용을 밝힌 레이싱 게임 'Marbles on Stream', 최근 이용평 '압도적으로 부정적'](https://www.gamemeca.com/view.php?gid=1786540)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
