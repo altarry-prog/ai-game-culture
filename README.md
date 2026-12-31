@@ -10,6 +10,7 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-31** [저작권·정책] [문체부·한국저작권위원회, '생성형 AI 저작권 상담사례집' 발간 — 실제 질문에 법률 해설 붙여](https://www.ddaily.co.kr/page/view/2026123109441288413)
 - **2026-12-30** [게임개발] [해외 게임 이용자 56.8% "AI가 게임을 더 좋게 할 것" — 부정적 예상은 13.8%, 콘진원 1만 명 조사](https://www.ajupress.com/view/20261230134219020)
 - **2026-12-30** [게임개발] [포켓페어 배급 책임자 "스팀은 생성형 AI 게임도 받아야" — 대신 AI 표시와 거르기 기능 강화 주장](https://zero1gaming.io/news/pocketpair-publishing-lead-steam-ai-disclosures-ban)
 - **2026-12-29** [월드모델] [AI가 그린 파노라마로 이어지는 3D 세계를 짓는 연구 'TerraWeld' 공개 — RTX 4090 한 장에서 장면당 약 5분](https://aiweekly.co/alerts/terraweld-builds-3d-gaussian-scenes-from-sparse-panoramas)
@@ -19,7 +20,6 @@
 - **2026-12-29** [게임개발] [국내 게임 이용자 54.5% "AI로 만든 게임, 별로 신경 안 써" — 콘진원 이용자 조사](https://biz.heraldcorp.com/article/10982611)
 - **2026-12-29** [게임개발] [인디 게임 '드로우 어 라이', AI 복제를 막으려 스팀보다 로블록스에 먼저 출시](https://www.gamemeca.com/view.php?gid=1786525)
 - **2026-12-29** [게임개발] [뒤늦게 AI 그림 사용을 밝힌 레이싱 게임 'Marbles on Stream', 최근 이용평 '압도적으로 부정적'](https://www.gamemeca.com/view.php?gid=1786540)
-- **2026-12-28** [영상·이미지] [Sand AI 새 영상 모델 MAGI-2.5 공개 — 참고 자료를 한 번에 70개까지, 1080p 최대 30초](https://higgsfield.ai/blog/magi-2-5-on-higgsfield)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
