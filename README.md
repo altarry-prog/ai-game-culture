@@ -3,13 +3,14 @@
 게임 개발, 월드 모델, 문화유산 복원, 창작 도구, 저작권 정책 소식을 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-game-culture/
-- **마지막 갱신**: 2027-01-01
+- **마지막 갱신**: 2027-01-02
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [게임개발] [[전망] Xbox 대표 "2027년 게임 만들기 장벽 더 빨리 낮아진다" — 좋은 게임 찾기는 이미 한계](https://windowsforum.com/news/xbox-ceo-asha-sharma-predicts-easier-game-creation-in-2027-as-ai-fuels-discovery-challenges.459487/)
 - **2027-01-01** [게임개발] [연말 사흘간 스팀 신작 10개 중 7개가 AI 사용 표시 — 밸브는 2월 체험판 행사 취소](https://zdnet.co.kr/view/?no=20270101062140)
 - **2026-12-31** [저작권·정책] [디자인 매체 Creative Bloq, 2026년을 'AI 표절이 현실 문제가 된 해'로 정리 — 책 표지·광고·상표 디자인 사례](https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design)
 - **2026-12-31** [게임개발] [12월 스팀 신작의 59%가 생성형 AI 사용 표시 — 1월 28.9%에서 두 배로](https://pasqualepillitteri.it/en/news/50966/steam-ai-games-record-december)
@@ -19,7 +20,6 @@
 - **2026-12-31** [저작권·정책] [문체부·한국저작권위원회, '생성형 AI 저작권 상담사례집' 발간 — 실제 질문에 법률 해설 붙여](https://www.ddaily.co.kr/page/view/2026123109441288413)
 - **2026-12-30** [게임개발] [스트리머 아스몬골드, 상금 10만 달러 'AI 게임 잼' 발표 — 1월 1일부터 28일까지 제작](https://www.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam)
 - **2026-12-30** [게임개발] [해외 게임 이용자 56.8% "AI가 게임을 더 좋게 할 것" — 부정적 예상은 13.8%, 콘진원 1만 명 조사](https://www.ajupress.com/view/20261230134219020)
-- **2026-12-30** [게임개발] [포켓페어 배급 책임자 "스팀은 생성형 AI 게임도 받아야" — 대신 AI 표시와 거르기 기능 강화 주장](https://zero1gaming.io/news/pocketpair-publishing-lead-steam-ai-disclosures-ban)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
