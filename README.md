@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [게임개발] [연말 사흘간 스팀 신작 10개 중 7개가 AI 사용 표시 — 밸브는 2월 체험판 행사 취소](https://zdnet.co.kr/view/?no=20270101062140)
+- **2026-12-31** [저작권·정책] [디자인 매체 Creative Bloq, 2026년을 'AI 표절이 현실 문제가 된 해'로 정리 — 책 표지·광고·상표 디자인 사례](https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design)
 - **2026-12-31** [게임개발] [12월 스팀 신작의 59%가 생성형 AI 사용 표시 — 1월 28.9%에서 두 배로](https://pasqualepillitteri.it/en/news/50966/steam-ai-games-record-december)
 - **2026-12-31** [게임개발] [팀 스위니 에픽게임즈 대표 "AI가 기존 게임 개발을 대신할 수준 — 적응할 시간은 몇 달" 주장](https://www.inven.co.kr/webzine/news/?news=325064)
 - **2026-12-31** [출판·음악] [스포티파이 인기 AI 가수 18팀, 반년 새 월간 청취자 약 3분의 2 감소](https://digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months)
 - **2026-12-31** [문화유산] [국가유산청, 경복궁에서 AI 해설 시범 운영 — QR코드로 4개 언어, 수준별 해설](https://www.m-i.kr/news/articleView.html?idxno=2037160)
 - **2026-12-31** [저작권·정책] [문체부·한국저작권위원회, '생성형 AI 저작권 상담사례집' 발간 — 실제 질문에 법률 해설 붙여](https://www.ddaily.co.kr/page/view/2026123109441288413)
+- **2026-12-30** [게임개발] [스트리머 아스몬골드, 상금 10만 달러 'AI 게임 잼' 발표 — 1월 1일부터 28일까지 제작](https://www.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam)
 - **2026-12-30** [게임개발] [해외 게임 이용자 56.8% "AI가 게임을 더 좋게 할 것" — 부정적 예상은 13.8%, 콘진원 1만 명 조사](https://www.ajupress.com/view/20261230134219020)
 - **2026-12-30** [게임개발] [포켓페어 배급 책임자 "스팀은 생성형 AI 게임도 받아야" — 대신 AI 표시와 거르기 기능 강화 주장](https://zero1gaming.io/news/pocketpair-publishing-lead-steam-ai-disclosures-ban)
-- **2026-12-29** [영상·이미지] [할리우드, AI를 조금씩 받아들이는 분위기 — 유족 동의로 고인 배우를 되살린 작품 잇따라](https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202)
-- **2026-12-29** [월드모델] [바이트댄스, 직접 설계하고 조종하는 월드 모델 'SeedWorld' 정식 공개 — 초대받은 기업부터](https://pandaily.com/bytedance-seed-seedworld-world-model-programmable-control-launch)
-- **2026-12-29** [월드모델] [AI가 그린 파노라마로 이어지는 3D 세계를 짓는 연구 'TerraWeld' 공개 — RTX 4090 한 장에서 장면당 약 5분](https://aiweekly.co/alerts/terraweld-builds-3d-gaussian-scenes-from-sparse-panoramas)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
