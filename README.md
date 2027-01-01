@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-31** [게임개발] [12월 스팀 신작의 59%가 생성형 AI 사용 표시 — 1월 28.9%에서 두 배로](https://pasqualepillitteri.it/en/news/50966/steam-ai-games-record-december)
 - **2026-12-31** [게임개발] [팀 스위니 에픽게임즈 대표 "AI가 기존 게임 개발을 대신할 수준 — 적응할 시간은 몇 달" 주장](https://www.inven.co.kr/webzine/news/?news=325064)
 - **2026-12-31** [출판·음악] [스포티파이 인기 AI 가수 18팀, 반년 새 월간 청취자 약 3분의 2 감소](https://digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months)
 - **2026-12-31** [문화유산] [국가유산청, 경복궁에서 AI 해설 시범 운영 — QR코드로 4개 언어, 수준별 해설](https://www.m-i.kr/news/articleView.html?idxno=2037160)
 - **2026-12-31** [저작권·정책] [문체부·한국저작권위원회, '생성형 AI 저작권 상담사례집' 발간 — 실제 질문에 법률 해설 붙여](https://www.ddaily.co.kr/page/view/2026123109441288413)
 - **2026-12-30** [게임개발] [해외 게임 이용자 56.8% "AI가 게임을 더 좋게 할 것" — 부정적 예상은 13.8%, 콘진원 1만 명 조사](https://www.ajupress.com/view/20261230134219020)
 - **2026-12-30** [게임개발] [포켓페어 배급 책임자 "스팀은 생성형 AI 게임도 받아야" — 대신 AI 표시와 거르기 기능 강화 주장](https://zero1gaming.io/news/pocketpair-publishing-lead-steam-ai-disclosures-ban)
+- **2026-12-29** [영상·이미지] [할리우드, AI를 조금씩 받아들이는 분위기 — 유족 동의로 고인 배우를 되살린 작품 잇따라](https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202)
+- **2026-12-29** [월드모델] [바이트댄스, 직접 설계하고 조종하는 월드 모델 'SeedWorld' 정식 공개 — 초대받은 기업부터](https://pandaily.com/bytedance-seed-seedworld-world-model-programmable-control-launch)
 - **2026-12-29** [월드모델] [AI가 그린 파노라마로 이어지는 3D 세계를 짓는 연구 'TerraWeld' 공개 — RTX 4090 한 장에서 장면당 약 5분](https://aiweekly.co/alerts/terraweld-builds-3d-gaussian-scenes-from-sparse-panoramas)
-- **2026-12-29** [저작권·정책] [한국저작권보호원, AI 저작권 쟁점 담은 영문 보고서 '2026 KCOPA REPORT' 발간](https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300135)
-- **2026-12-29** [영상·이미지] [Sand AI, 소리까지 함께 만드는 4,820억 매개변수 영상 모델 MAGI-2 가중치 공개 — 비상업용](https://neurohive.io/en/news/magi-2-open-video-model-with-audio/)
-- **2026-12-29** [저작권·정책] [플레이스테이션, 이용자 개인정보로 AI를 학습할 수 있게 약관 변경 — 석 달 뒤에야 안내 메일](https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

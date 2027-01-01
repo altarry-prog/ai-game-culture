@@ -40,6 +40,10 @@
 - 텐센트 **HY World 3** (2026.12.21): 글·사진으로 3D 장면을 만들고, AI 에이전트가 부품별로 나눠 물건을 바꿉니다. 공개 가중치는 확인되지 않았습니다.
 - **TerraWeld** (2026.12.29 소개, 연구): AI가 만든 파노라마 12장을 맞추고 고쳐 하나의 3D 가우시안 장면으로 합칩니다. RTX 4090 한 장에서 장면당 약 317초가 걸립니다(논문 기준).
 
+### 다른 갈래: 조종할 수 있는 세계
+
+- 바이트댄스 **SeedWorld 1.0 Preview** (2026.12.29 정식 공개): 이미지·영상·스케치·3D 형태로 세계를 만들고 카메라 경로와 물리를 조종합니다. 초대받은 기업만 쓸 수 있고, 성능은 회사 발표 기준입니다.
+
 ## 3. 영상 생성과의 관계
 
 → [01-core-tech/04-multimodal-video.md](https://github.com/altarry-prog/ai-core-tech/blob/main/docs/04-multimodal-video.md)
@@ -66,6 +70,7 @@
 - Senrama, 텐센트 HY World 3 (2026.12.21): https://senrama.com/articles/news/tencent-hy-world-3-editable-3d-worlds-agent-composer/
 - AI Weekly, TerraWeld (2026.12.29): https://aiweekly.co/alerts/terraweld-builds-3d-gaussian-scenes-from-sparse-panoramas
 - Higgsfield, MAGI-2.5 소개 (2026.12.28): https://higgsfield.ai/blog/magi-2-5-on-higgsfield
+- Pandaily, 바이트댄스 SeedWorld (2026.12.30): https://pandaily.com/bytedance-seed-seedworld-world-model-programmable-control-launch
 
 ## 업데이트 기록
 
@@ -74,3 +79,4 @@
 - 2026-12-26: 텐센트 HY World 3 추가
 - 2026-12-30: TerraWeld 추가
 - 2026-12-31: MAGI-2.5 추가
+- 2027-01-01: SeedWorld 추가

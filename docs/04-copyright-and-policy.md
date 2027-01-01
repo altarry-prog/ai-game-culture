@@ -46,6 +46,7 @@
 - 게임 이용자 정보: 플레이스테이션 개인정보 방침(2026.9.29 적용)이 개인정보의 AI 학습 이용을 허용했습니다. 거부 항목이 없고, 안내 메일은 12월 성탄절 무렵에 갔습니다.
 - 음원 서비스: 타이달이 90일간 들어온 곡의 43%를 완전한 AI 생성곡으로 판단하고, 그런 곡을 목록에서 내렸습니다(2026.12.28 보도, 자체 점검).
 - 음악 이용 흐름: 스포티파이 인기 AI 가수 18팀의 월간 청취자 합계가 반년 새 1,430만 명에서 490만 명으로 줄었습니다(2026.12.31 보도, 민간 매체 집계).
+- 고인 배우 재현: 발 킬머·클라크 게이블·베티 페이지를 AI로 되살린 작품이 유족이나 권리 관리자의 동의를 받아 만들어졌습니다(2026.12.29 보도).
 
 ## 4. 도서관이 챙길 점
 
@@ -87,6 +88,7 @@
 - 한국경제TV, 2026 KCOPA REPORT (2026.12.30): https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300135
 - 디지털데일리, 생성형 AI 저작권 상담사례집 (2026.12.31): https://www.ddaily.co.kr/page/view/2026123109441288413
 - Digital Trends, 스포티파이 AI 가수 청취자 (2026.12.31): https://digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months
+- Euronews, 할리우드와 AI (2026.12.29): https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202
 
 ## 업데이트 기록
 
@@ -101,4 +103,4 @@
 - 2026-12-29: '귀멸의 칼날' AI 팬 영화 삭제 추가 / 오후: 음악인 노조 소송 확대 신청 기각 추가
 - 2026-12-30: 플레이스테이션 AI 학습 방침, 타이달 AI 생성곡 삭제 추가 / 오후: KCOPA REPORT 추가
 - 2026-12-31: 생성형 AI 저작권 상담사례집 추가
-- 2027-01-01: 스포티파이 AI 가수 청취자 감소 추가
+- 2027-01-01: 스포티파이 AI 가수 청취자 감소 추가 / 오전: 할리우드 고인 재현 사례 추가
