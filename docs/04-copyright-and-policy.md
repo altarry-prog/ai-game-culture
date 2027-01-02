@@ -14,6 +14,7 @@
 | 2026.12.22 | 문화기술 얼라이언스 세미나 | 기술 수요 290건 발굴. 2028년 신규 연구개발과 제5차 문화기술 기본계획에 반영 예정 |
 | 2026.12.29 | 한국저작권보호원 영문 '2026 KCOPA REPORT' 발간 | AI 저작권 기준, AI 생성물 식별, 자료 수집·지식 증류 쟁점 등. 누리집 무료 공개 |
 | 2026.12.31 | **「생성형 AI 저작권 상담사례집」** 발간 (한국저작권위원회 공동) | 상담 질문을 바탕으로 AI 결과물의 저작권, 학습 데이터 이용, 침해 문제를 해설. 누리집 무료 공개 |
+| 2027.1.2 보도 | 창작자 AI 도구 구독료 지원 확대 | 75억 원 → 149억 원, 출판·웹툰 등 6개 분야의 개인·기업. 자격·한도는 공고 전 |
 
 - 안내서는 저작권위원회 누리집에서 볼 수 있습니다.
 - 서울 저작권 포럼에서는 미국 판결도 소개됐습니다: 합법적으로 얻은 저작물의 학습은 공정이용이 될 수 있지만, 불법 복제물 이용은 침해로 본 판단(Anthropic 사건).
@@ -91,6 +92,7 @@
 - Arts & Voices, 타이달 AI 생성곡 삭제 (2026.12.28): https://artsandvoices.com/articles/43-of-tracks-sent-to-tidal-were-ai-generated-tidal-removed-them
 - 한국경제TV, 2026 KCOPA REPORT (2026.12.30): https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300135
 - 디지털데일리, 생성형 AI 저작권 상담사례집 (2026.12.31): https://www.ddaily.co.kr/page/view/2026123109441288413
+- 한국IT산업뉴스, 창작자 AI 구독료 지원 (2027.1.2): https://www.koreaiin.com/news/1020806
 - Digital Trends, 스포티파이 AI 가수 청취자 (2026.12.31): https://digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months
 - Euronews, 할리우드와 AI (2026.12.29): https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202
 - Creative Bloq, 2026년 AI 표절 정리 (2026.12.31): https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design
@@ -112,4 +114,4 @@
 - 2026-12-30: 플레이스테이션 AI 학습 방침, 타이달 AI 생성곡 삭제 추가 / 오후: KCOPA REPORT 추가
 - 2026-12-31: 생성형 AI 저작권 상담사례집 추가
 - 2027-01-01: 스포티파이 AI 가수 청취자 감소 추가 / 오전: 할리우드 고인 재현 사례 추가 / 오후: 디자인 분야 AI 표절 사례 추가 / 저녁: AI 음악 끄기 청원 추가
-- 2027-01-02: Suno 퍼블리시티권 소송 추가 / 오후: 미국 AI 그림 저작권 판결 추가
+- 2027-01-02: Suno 퍼블리시티권 소송 추가 / 오후: 미국 AI 그림 저작권 판결 추가 / 밤: 창작자 AI 구독료 지원 확대 추가

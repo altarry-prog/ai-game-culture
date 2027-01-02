@@ -65,6 +65,7 @@
 - 스트리머 아스몬골드가 상금 10만 달러 규모의 'AI 게임 잼'을 엽니다. 제작 기간은 2027.1.1~28이고 쓴 AI 도구를 모두 밝혀야 합니다(2026.12.30 발표, 규정은 초안).
 - [전망] Xbox 아샤 샤르마 대표는 2027년에 게임 만들기 장벽이 더 빨리 낮아지지만, 이용자가 게임을 찾는 구조는 이미 무너지고 있다고 주장했습니다(2027.1.1 X 게시, 근거 수치는 없음).
 - 2026년 스팀 신작은 3만 6,144개로 2025년보다 약 71% 늘었습니다. 4분기 신작 1만 4,847개의 약 55%가 생성형 AI 사용을 표시했습니다(SteamDB 집계, 2027.1.1 게임메카 보도). 번역에만 쓴 게임도 포함됩니다.
+- 2027년 출시 예정 스팀 게임 205개 중 AI 사용을 표시한 것은 44개(21%)입니다(2027.1.2 확인, AI Play Chart). 대형 기대작은 대부분 표시가 없지만, 개발사 자기 신고라 AI를 안 썼다는 뜻은 아닙니다.
 
 ## 4. 직접 만들어 보고 싶다면 (오픈소스 도구)
 
@@ -120,6 +121,7 @@
 - Inven Global, 아스몬골드 AI 게임 잼 (2026.12.30): https://www.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam
 - WindowsForum, Xbox 대표의 2027년 전망 (2027.1.1): https://windowsforum.com/news/xbox-ceo-asha-sharma-predicts-easier-game-creation-in-2027-as-ai-fuels-discovery-challenges.459487/
 - 게임메카, 2026년 스팀 신작과 AI 표시 (2027.1.1): https://www.gamemeca.com/en/view.php?gid=1786797
+- Geekiki, 2027년 스팀 게임 AI 표시 (2027.1.2): https://geekiki.com/blog/so-21-dos-jogos-de-2027-na-steam-declaram-ia-e-os-grandes-quase-nao-declaram?lang=en
 - 인벤 글로벌, 넥슨 GDC 2027 발표 예고 (2026.12.28): https://www.invenglobal.com/articles/30525/nexon-brings-game-ai-findings-from-76025-reviews-to-gdc-2027
 
 ## 업데이트 기록
@@ -135,4 +137,4 @@
 - 2026-12-29: 경기콘텐츠진흥원 가이드북, 시연판 복제 우려, Neushade 엔진 추가 / 오후: AI 사용 공개 논란, 로블록스 선출시, 소비자 거부감 조사 추가
 - 2026-12-30: 콘진원 게임이용자 조사 추가 / 오후: 콘진원 해외 이용자 조사, 포켓페어 의견 추가
 - 2027-01-01: 팀 스위니 발언 추가 / 오전: 12월 스팀 AI 표시 비율 추가 / 오후: 연말 스팀 신작 조사와 넥스트 페스트 취소, AI 게임 잼 추가
-- 2027-01-02: Xbox 대표 2027년 전망 추가 / 오전: 2026년 스팀 신작 연간 집계 추가 / 오후: 넥슨 이용평 분석 발표 예고 추가
+- 2027-01-02: Xbox 대표 2027년 전망 추가 / 오전: 2026년 스팀 신작 연간 집계 추가 / 오후: 넥슨 이용평 분석 발표 예고 추가 / 밤: 2027년 출시 예정작 AI 표시 비율 추가

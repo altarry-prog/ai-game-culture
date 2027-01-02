@@ -10,6 +10,8 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-02** [저작권·정책] [문체부, 창작자 AI 도구 구독료 지원 75억 원에서 149억 원으로 — 출판·웹툰 등 6개 분야로 확대](https://www.koreaiin.com/news/1020806)
+- **2027-01-02** [게임개발] [2027년 출시 예정 스팀 게임 205개 중 21%만 AI 사용 표시 — 대형 기대작은 대부분 표시 없어](https://geekiki.com/blog/so-21-dos-jogos-de-2027-na-steam-declaram-ia-e-os-grandes-quase-nao-declaram?lang=en)
 - **2027-01-01** [게임개발] [2026년 스팀 신작 3만 6,144개로 71% 증가 — 4분기 신작의 약 55%가 생성형 AI 사용 표시](https://www.gamemeca.com/en/view.php?gid=1786797)
 - **2027-01-01** [게임개발] [[전망] Xbox 대표 "2027년 게임 만들기 장벽 더 빨리 낮아진다" — 좋은 게임 찾기는 이미 한계](https://windowsforum.com/news/xbox-ceo-asha-sharma-predicts-easier-game-creation-in-2027-as-ai-fuels-discovery-challenges.459487/)
 - **2027-01-01** [게임개발] [연말 사흘간 스팀 신작 10개 중 7개가 AI 사용 표시 — 밸브는 2월 체험판 행사 취소](https://zdnet.co.kr/view/?no=20270101062140)
@@ -18,8 +20,6 @@
 - **2026-12-31** [게임개발] [12월 스팀 신작의 59%가 생성형 AI 사용 표시 — 1월 28.9%에서 두 배로](https://pasqualepillitteri.it/en/news/50966/steam-ai-games-record-december)
 - **2026-12-31** [게임개발] [팀 스위니 에픽게임즈 대표 "AI가 기존 게임 개발을 대신할 수준 — 적응할 시간은 몇 달" 주장](https://www.inven.co.kr/webzine/news/?news=325064)
 - **2026-12-31** [출판·음악] [스포티파이 인기 AI 가수 18팀, 반년 새 월간 청취자 약 3분의 2 감소](https://digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months)
-- **2026-12-31** [문화유산] [국가유산청, 경복궁에서 AI 해설 시범 운영 — QR코드로 4개 언어, 수준별 해설](https://www.m-i.kr/news/articleView.html?idxno=2037160)
-- **2026-12-31** [저작권·정책] [문체부·한국저작권위원회, '생성형 AI 저작권 상담사례집' 발간 — 실제 질문에 법률 해설 붙여](https://www.ddaily.co.kr/page/view/2026123109441288413)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
