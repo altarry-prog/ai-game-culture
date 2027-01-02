@@ -49,6 +49,7 @@
 - 고인 배우 재현: 발 킬머·클라크 게이블·베티 페이지를 AI로 되살린 작품이 유족이나 권리 관리자의 동의를 받아 만들어졌습니다(2026.12.29 보도).
 - 디자인 표절 논란: Creative Bloq가 AI로 책 표지·광고·브랜드 디자인을 베꼈다는 2026년 사례를 정리했습니다(2026.12.31). 대부분 의혹이나 당사자 설명 단계입니다.
 - AI 음악 끄기 청원: 가수 bbno$가 애플뮤직·스포티파이·유튜브뮤직에 AI 생성곡을 빼는 설정을 요구했고, 4만 6,500명 넘게 서명했습니다(2026.12.31 보도 기준).
+- 미국: 음악인·유족 약 20명이 낸 퍼블리시티권 집단소송에서 Suno가 기각을 신청했습니다(2026.12.8, 12.30 보도). 가수 이름 입력은 양식을 뜻하는 표현의 자유라는 주장이며, 법원 판단은 아직 없습니다.
 
 ## 4. 도서관이 챙길 점
 
@@ -93,6 +94,7 @@
 - Euronews, 할리우드와 AI (2026.12.29): https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202
 - Creative Bloq, 2026년 AI 표절 정리 (2026.12.31): https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design
 - 빌보드 캐나다, bbno$ AI 음악 필터 청원 (2026.12.29): https://ca.billboard.com/music/music-news/bbno-ai-petition-streaming
+- PPC Land, Suno의 집단소송 기각 신청 (2026.12.30): https://ppc.land/type-jason-isbell-and-suno-writes-americana-it-calls-that-free-speech
 
 ## 업데이트 기록
 
@@ -108,3 +110,4 @@
 - 2026-12-30: 플레이스테이션 AI 학습 방침, 타이달 AI 생성곡 삭제 추가 / 오후: KCOPA REPORT 추가
 - 2026-12-31: 생성형 AI 저작권 상담사례집 추가
 - 2027-01-01: 스포티파이 AI 가수 청취자 감소 추가 / 오전: 할리우드 고인 재현 사례 추가 / 오후: 디자인 분야 AI 표절 사례 추가 / 저녁: AI 음악 끄기 청원 추가
+- 2027-01-02: Suno 퍼블리시티권 소송 추가
