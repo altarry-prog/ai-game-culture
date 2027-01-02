@@ -13,6 +13,7 @@
 - 개발자 83%가 3년 안에 AI가 팀 규모와 역할을 바꿀 것으로 예상했습니다.
 - 국내: 한국콘텐츠진흥원 종사자 조사(3,000명)에서 **88.2%**가 업무에 AI 사용(지난해 72%), 73.1%가 생산성 향상 응답 (시사저널e, 2026.12.22)
 - 2026년 스팀 출시작 34,823개 중 43.7%가 생성형 AI 사용을 표시 (같은 기사)
+- 넥슨은 스팀 게임 172개의 AI 관련 이용평 7만 6,025건을 분석한 결과와 18개 항목 진단 도구를 GDC 2027(2027.3.4)에서 발표할 예정입니다(2026.12.28 보도).
 
 ## 2. 국내 사례: 게임 그림 규격 벤치마크 (앵커노드 × 업스테이지)
 
@@ -119,6 +120,7 @@
 - Inven Global, 아스몬골드 AI 게임 잼 (2026.12.30): https://www.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam
 - WindowsForum, Xbox 대표의 2027년 전망 (2027.1.1): https://windowsforum.com/news/xbox-ceo-asha-sharma-predicts-easier-game-creation-in-2027-as-ai-fuels-discovery-challenges.459487/
 - 게임메카, 2026년 스팀 신작과 AI 표시 (2027.1.1): https://www.gamemeca.com/en/view.php?gid=1786797
+- 인벤 글로벌, 넥슨 GDC 2027 발표 예고 (2026.12.28): https://www.invenglobal.com/articles/30525/nexon-brings-game-ai-findings-from-76025-reviews-to-gdc-2027
 
 ## 업데이트 기록
 
@@ -133,4 +135,4 @@
 - 2026-12-29: 경기콘텐츠진흥원 가이드북, 시연판 복제 우려, Neushade 엔진 추가 / 오후: AI 사용 공개 논란, 로블록스 선출시, 소비자 거부감 조사 추가
 - 2026-12-30: 콘진원 게임이용자 조사 추가 / 오후: 콘진원 해외 이용자 조사, 포켓페어 의견 추가
 - 2027-01-01: 팀 스위니 발언 추가 / 오전: 12월 스팀 AI 표시 비율 추가 / 오후: 연말 스팀 신작 조사와 넥스트 페스트 취소, AI 게임 잼 추가
-- 2027-01-02: Xbox 대표 2027년 전망 추가 / 오전: 2026년 스팀 신작 연간 집계 추가
+- 2027-01-02: Xbox 대표 2027년 전망 추가 / 오전: 2026년 스팀 신작 연간 집계 추가 / 오후: 넥슨 이용평 분석 발표 예고 추가
